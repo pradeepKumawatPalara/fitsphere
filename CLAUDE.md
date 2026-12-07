@@ -38,6 +38,16 @@ estimates `llm`. The working files, photos and tools stay in `D:\fitsphere-data`
 Serper.dev key there (`brand-check-tools\serper.env`) is never printed or committed. No migration, no phone
 change, no new build. **On `fitsphere-dev`: `foods:import` after merging; only when the owner says so.**
 
+**Exercise library cleanup and a backed-up refresh — built on branch `data/exercise-library-cleanup` (D-128,
+2026-12-07).** Plan: `docs/plans/exercise-library-cleanup.md`. From the owner's trainer audit: 16 duplicate exercises
+merged (one code kept, the other name a search word; `data/exercises/merged-codes.csv`), 50 exercises added (40 with
+details, whose how-to text falls under RB-05; 10 sports), our list's names in Title Case, 74 of our exercises placed,
+22 search words. 2,153 exercises; 32 sports in no category (no Sports category yet). `npm run exercises:refresh` (backs
+up to `backups/exercises/`, not committed; stops if a coach table names a dropped code unless `--remap-references`;
+imports; sets `seconds_per_rep` again, which this importer does not write) and `exercises:restore`. No migration, no
+phone change, no new build. **On `fitsphere-dev`: `exercises:refresh -- --dry-run`, then `exercises:refresh`, from the
+owner's PC (the owner's word, 2026-12-07).**
+
 **Voice meal logging from the Search foods box, read by OpenAI — merged (pull request #123,
 2026-11-18; D-115, ADR-0010).** Plan:
 `docs/plans/voice-meal-logging.md` (Accepted). A "Speak your meal" row under Search foods (E-28, on-device
