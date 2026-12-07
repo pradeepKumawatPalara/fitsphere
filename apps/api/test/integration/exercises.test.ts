@@ -49,7 +49,8 @@ describe('D-50 exercises:import', () => {
     const { rows } = await client.query<{ total: number; without: number }>(
       `select count(*)::int as total, count(*) filter (where met is null)::int as without from app.exercises`,
     );
-    expect(rows[0]).toEqual({ total: 2119, without: 270 });
+    // D-128: 16 duplicates merged and 50 exercises added; 12 of those have no Compendium activity.
+    expect(rows[0]).toEqual({ total: 2153, without: 282 });
     const running = await client.query(`select log_type, compendium_code, met::text, aliases from app.exercises where code = 'running'`);
     expect(running.rows).toEqual([{ log_type: 'distance_time', compendium_code: '12145', met: '10.5', aliases: ['run', 'outdoor run'] }]);
     const bands = await client.query(`select count(*)::int as n from app.exercise_speed_mets`);
@@ -64,13 +65,13 @@ describe('D-50 exercises:import', () => {
       },
     ]);
     const placed = await client.query(`select count(*)::int as n from app.exercises where places <> '[]'::jsonb`);
-    expect(placed.rows).toEqual([{ n: 2019 }]);
+    expect(placed.rows).toEqual([{ n: 2121 }]);
   });
 
   it('D-81 imports every library row’s details, each place of an exercise with its own', async () => {
     const { rows } = await client.query(`select count(*)::int as total, count(distinct exercise_code)::int as exercises,
       count(video_url)::int as videos from app.exercise_details`);
-    expect(rows[0]).toEqual({ total: 2090, exercises: 2019, videos: 0 });
+    expect(rows[0]).toEqual({ total: 2130, exercises: 2047, videos: 0 });
     const bench = await client.query(
       `select exercise_code, category, sub_group, primary_muscle, muscles_worked, equipment, tags, how_to, watch_for, video_url
        from app.exercise_details where library_row = 1`,
@@ -116,9 +117,9 @@ describe('D-50 exercises:import', () => {
       LIST.filter((exercise) => exercise.code !== 'devil-press'),
       DETAILS.filter((detail) => detail.exerciseCode !== 'devil-press'),
     );
-    expect((await client.query(`select count(*)::int as n from app.exercise_details`)).rows[0]?.n).toBe(2087);
+    expect((await client.query(`select count(*)::int as n from app.exercise_details`)).rows[0]?.n).toBe(2127);
     await importExercises(client, LIST, DETAILS);
-    expect((await client.query(`select count(*)::int as n from app.exercise_details`)).rows[0]?.n).toBe(2090);
+    expect((await client.query(`select count(*)::int as n from app.exercise_details`)).rows[0]?.n).toBe(2130);
   });
 
   it('gives the same table when run again, removes an exercise no longer listed, and leaves the table as it was on a failure', async () => {
@@ -127,11 +128,11 @@ describe('D-50 exercises:import', () => {
     expect((await client.query(`select 1 from app.exercise_speed_mets where exercise_code = 'cycling'`)).rowCount).toBe(0);
 
     await expect(importExercises(client, [...LIST.slice(0, 5), { ...LIST[5]!, met: -1 }])).rejects.toThrow();
-    expect((await client.query(`select count(*)::int as n from app.exercises`)).rows[0]?.n).toBe(2117);
+    expect((await client.query(`select count(*)::int as n from app.exercises`)).rows[0]?.n).toBe(2151);
 
     await importExercises(client, LIST, DETAILS);
-    expect((await client.query(`select count(*)::int as n from app.exercises`)).rows[0]?.n).toBe(2119);
-    expect((await client.query(`select count(*)::int as n from app.exercise_details`)).rows[0]?.n).toBe(2090);
+    expect((await client.query(`select count(*)::int as n from app.exercises`)).rows[0]?.n).toBe(2153);
+    expect((await client.query(`select count(*)::int as n from app.exercise_details`)).rows[0]?.n).toBe(2130);
   });
 });
 
@@ -164,7 +165,7 @@ describe('authorization: GET /v1/exercises', () => {
 
     expect(response.statusCode).toBe(200);
     const body: ExercisesResponse = response.json();
-    expect(body.items).toHaveLength(2119);
+    expect(body.items).toHaveLength(2153);
     expect(body.items?.find((exercise) => exercise.code === 'standard-push-up')).toEqual({
       code: 'standard-push-up',
       name: 'Standard Push-Up',
@@ -209,7 +210,7 @@ describe('authorization: GET /v1/exercises', () => {
     });
     // Devil Press is in three places with three different equipments: the first place's.
     expect(find(first, 'devil-press')?.details).toMatchObject({ place: { category: 'Dumbbell', subGroup: 'Full Body' }, equipment: 'Dumbbell' });
-    // Our own Running is in no place of the library.
+    // Our own Running has a place since D-128, but no details yet.
     expect(find(first, 'running')?.details).toBeNull();
 
     // A video given only for Devil Press's second place is its video, and the list's version changes.

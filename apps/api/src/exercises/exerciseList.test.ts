@@ -32,8 +32,8 @@ function refusal(...rows: string[]): string {
 describe('D-50 the exercise list', () => {
   it('reads every exercise of data/exercises/exercise-list.csv', () => {
     const list = readExerciseList(LIST);
-    // 334 until D-67, when the library replaced 47 of them.
-    expect(list).toHaveLength(287);
+    // 334 until D-67, when the library replaced 47 of them; 297 since the trainer audit (D-128) added 10 sports.
+    expect(list).toHaveLength(297);
     expect(list.find((exercise) => exercise.code === 'running')).toEqual({
       code: 'running',
       name: 'Running',
@@ -123,8 +123,9 @@ describe('D-67 the exercise library', () => {
 
   it('adds the sheet\u2019s new exercises to the list, each with its places, and gives ours theirs', () => {
     const all = readExerciseLibrary(LIBRARY, list);
-    expect(all).toHaveLength(2119);
-    expect(all.filter((exercise) => exercise.places.length > 0)).toHaveLength(1832 + 187);
+    // D-128: 16 duplicates merged, 50 exercises added, every exercise but 32 sports placed.
+    expect(all).toHaveLength(2153);
+    expect(all.filter((exercise) => exercise.places.length > 0)).toHaveLength(2121);
     expect(all.find((exercise) => exercise.code === 'push-press')?.places).toEqual([
       { category: 'Barbell', subGroup: 'Shoulders' },
       { category: 'CrossFit / Functional Fitness', subGroup: 'Weightlifting & Loaded' },

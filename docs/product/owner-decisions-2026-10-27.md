@@ -4083,6 +4083,37 @@ checksum), and the configuration template was left as it is.*
 
 ---
 
+## D-128 Exercise library cleanup: duplicates merged, gaps filled, a backed-up refresh
+- Status: **Accepted** (the owner, in chat, 2026-12-07: "I am the owner of the app, perform these steps: Take the export of
+  all data you are going to modify and then refresh the db with right dataset", after approving the eight-point cleanup
+  plan). Number taken as the next free one after D-127; the owner may renumber. Branch `data/exercise-library-cleanup`.
+- Problem: a trainer's audit of `app.exercises` (2,119 exercises) against a 1,012-exercise reference list found 95% of it,
+  but 16 pairs of duplicate exercises under two names, 28 common exercises missing and 22 only partly covered,
+  233 names in sentence case where the rest are in Title Case, and 100 exercises in no category.
+- Answer (`docs/plans/exercise-library-cleanup.md`):
+  - 16 duplicates merged: one code kept, the other name kept as a search word, the other row kept as a second place
+    (`repeat of row N` or `in our list as …`). `data/exercises/merged-codes.csv` lists each dropped code and the code it
+    became. Trainee workouts keep names, not codes, so none changes. Deficit Handstand Push-Up takes its twin's
+    Compendium MET (02022, 3.8); every other kept exercise keeps its own values.
+  - 50 exercises added: 40 to the library with details (muscles, equipment, three how-to steps, what to watch for) and
+    10 sports to our list. A Compendium code and MET only where the 2024 Compendium lists the activity (rugby 15560,
+    baseball 15620, the martial arts 15430, surfing 18220, downhill skiing 19160, open-water swimming 18300) or by the
+    library's rule for that kind of movement; none for pickleball, padel, meditation, Yoga Nidra and a few gymnastics
+    skills, whose calories are typed. Karate and Taekwondo become exercises of their own instead of other names for
+    Martial Arts.
+  - Our list's 233 sentence-case names in Title Case; 74 of our exercises given a category; 22 more search words
+    (Vajrasana, Surya Namaskar, OHP, RDL, …). 32 sports stay in no category: the library has no Sports category, and
+    adding one is a change to `EXERCISE_SUB_GROUPS` and the phone's filter, left to the owner.
+  - `npm run exercises:refresh` replaces a bare `exercises:import` on a shared database: it checks the files, backs up
+    every row it replaces to `backups/exercises/<UTC time>/` (kept on the PC, not committed), stops if any other table
+    (the coach app's included) names a dropped code unless `--remap-references` points it at the kept one, imports, sets
+    each exercise's time for one rep again (4 s weights, 3 s bodyweight reps, as `feat/exercise-time-per-rep` does,
+    which this importer does not write yet), and checks the result. `--dry-run` changes nothing.
+    `npm run exercises:restore -- <backup>` puts a backup back exactly. Rehearsed on a copy of the live data
+    (2026-12-07), restore byte-identical.
+- Not done: details for the 74 newly placed exercises of our own list (their "?" shows no how-to yet); a Sports
+  category; the coach app's own copies of exercise names in its workouts are left as written.
+
 ## Proposed replacement wording for the two invariants
 *(Approved by the owner and applied to `.claude/rules/project-invariants.md` on 2026-10-27.
 Invariant #1 was later updated for D-10, D-13 and D-16; the rules file holds the current wording.)*

@@ -36,8 +36,9 @@ describe('D-81 the exercise library details file', () => {
   const details = readExerciseDetails(DETAILS, LIBRARY, LIST);
 
   it('gives every row of the review sheet its details, each to an exercise of the list', () => {
-    expect(details).toHaveLength(2090);
-    expect(details.map((detail) => detail.row)).toEqual(Array.from({ length: 2090 }, (_, at) => at + 1));
+    expect(details).toHaveLength(2130);
+    // Rows 1–2130 have details; the 74 rows D-128 added to place our own list's exercises have none yet.
+    expect(details.map((detail) => detail.row)).toEqual(Array.from({ length: 2130 }, (_, at) => at + 1));
     const codes = new Set(LIST.map((exercise) => exercise.code));
     expect(details.every((detail) => codes.has(detail.exerciseCode))).toBe(true);
     expect(details.filter((detail) => detail.videoUrl !== null)).toHaveLength(0);
@@ -132,7 +133,7 @@ describe('D-81 converting the owner’s file', () => {
     ]);
     expect(rows[1]).toHaveLength(13);
     expect(rows[1]?.at(-1)).toBe('');
-    expect(missing).toHaveLength(2087);
+    expect(missing).toHaveLength(2201);
     expect(missing.slice(0, 3)).toEqual([2, 3, 4]);
   });
 

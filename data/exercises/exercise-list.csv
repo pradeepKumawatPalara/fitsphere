@@ -1,288 +1,298 @@
 code,name,group,log_type,compendium_code,met,aliases
-barbell-front-squat,Barbell front squat,barbell,weight_reps,02052,5.0,front squat
-barbell-box-squat,Barbell box squat,barbell,weight_reps,02052,5.0,box squat
-barbell-overhead-squat,Barbell overhead squat,barbell,weight_reps,02052,5.0,overhead squat
-barbell-zercher-squat,Barbell Zercher squat,barbell,weight_reps,02052,5.0,zercher squat
-barbell-split-squat,Barbell split squat,barbell,weight_reps,02052,5.0,
-deadlift,Deadlift,barbell,weight_reps,02052,5.0,barbell deadlift;conventional deadlift
-sumo-deadlift,Sumo deadlift,barbell,weight_reps,02052,5.0,
-romanian-deadlift,Romanian deadlift,barbell,weight_reps,02052,5.0,RDL;barbell RDL
-stiff-leg-deadlift,Stiff-leg deadlift,barbell,weight_reps,02052,5.0,straight-leg deadlift
-rack-pull,Rack pull,barbell,weight_reps,02052,5.0,
-barbell-incline-bench-press,Barbell incline bench press,barbell,weight_reps,02054,3.5,incline bench press
-barbell-decline-bench-press,Barbell decline bench press,barbell,weight_reps,02054,3.5,decline bench press
-close-grip-bench-press,Close-grip bench press,barbell,weight_reps,02054,3.5,CGBP
-barbell-floor-press,Barbell floor press,barbell,weight_reps,02054,3.5,floor press
-push-press,Push press,barbell,weight_reps,02054,3.5,
-pendlay-row,Pendlay row,barbell,weight_reps,02054,3.5,
-barbell-curl,Barbell curl,barbell,weight_reps,02054,3.5,bicep curl;biceps curl
-ez-bar-curl,EZ-bar curl,barbell,weight_reps,02054,3.5,EZ curl
-barbell-reverse-curl,Barbell reverse curl,barbell,weight_reps,02054,3.5,reverse curl
-barbell-preacher-curl,Barbell preacher curl,barbell,weight_reps,02054,3.5,preacher curl;EZ preacher curl
-skull-crusher,Skull crusher,barbell,weight_reps,02054,3.5,lying triceps extension;French press
-barbell-upright-row,Barbell upright row,barbell,weight_reps,02054,3.5,upright row
-barbell-shrug,Barbell shrug,barbell,weight_reps,02054,3.5,shrug;shrugs
-barbell-hip-thrust,Barbell hip thrust,barbell,weight_reps,02054,3.5,hip thrust
-barbell-glute-bridge,Barbell glute bridge,barbell,weight_reps,02054,3.5,
-good-morning,Good morning,barbell,weight_reps,02054,3.5,
-barbell-thruster,Barbell thruster,barbell,weight_reps,02054,3.5,thruster
-power-clean,Power clean,barbell,weight_reps,02050,6.0,clean
-hang-clean,Hang clean,barbell,weight_reps,02050,6.0,
-clean-and-jerk,Clean and jerk,barbell,weight_reps,02050,6.0,
-dumbbell-incline-bench-press,Dumbbell incline bench press,dumbbell,weight_reps,02054,3.5,incline dumbbell press
-dumbbell-decline-bench-press,Dumbbell decline bench press,dumbbell,weight_reps,02054,3.5,decline dumbbell press
-dumbbell-floor-press,Dumbbell floor press,dumbbell,weight_reps,02054,3.5,
-dumbbell-incline-fly,Dumbbell incline fly,dumbbell,weight_reps,02054,3.5,incline fly
-dumbbell-pullover,Dumbbell pullover,dumbbell,weight_reps,02054,3.5,pullover
-arnold-press,Arnold press,dumbbell,weight_reps,02054,3.5,
-dumbbell-lateral-raise,Dumbbell lateral raise,dumbbell,weight_reps,02054,3.5,lateral raise;side raise;side lateral raise
-dumbbell-front-raise,Dumbbell front raise,dumbbell,weight_reps,02054,3.5,front raise
-dumbbell-upright-row,Dumbbell upright row,dumbbell,weight_reps,02054,3.5,
-dumbbell-shrug,Dumbbell shrug,dumbbell,weight_reps,02054,3.5,
-hammer-curl,Hammer curl,dumbbell,weight_reps,02054,3.5,dumbbell hammer curl
-concentration-curl,Concentration curl,dumbbell,weight_reps,02054,3.5,
-dumbbell-incline-curl,Dumbbell incline curl,dumbbell,weight_reps,02054,3.5,incline curl
-dumbbell-preacher-curl,Dumbbell preacher curl,dumbbell,weight_reps,02054,3.5,
-zottman-curl,Zottman curl,dumbbell,weight_reps,02054,3.5,
-dumbbell-skull-crusher,Dumbbell skull crusher,dumbbell,weight_reps,02054,3.5,dumbbell lying triceps extension
-dumbbell-triceps-kickback,Dumbbell triceps kickback,dumbbell,weight_reps,02054,3.5,triceps kickback;tricep kickback
-one-arm-dumbbell-row,One-arm dumbbell row,dumbbell,weight_reps,02054,3.5,dumbbell row;single-arm dumbbell row
-renegade-row,Renegade row,dumbbell,weight_reps,02054,3.5,
-dumbbell-deadlift,Dumbbell deadlift,dumbbell,weight_reps,02052,5.0,
-dumbbell-romanian-deadlift,Dumbbell Romanian deadlift,dumbbell,weight_reps,02052,5.0,dumbbell RDL
-single-leg-romanian-deadlift,Single-leg Romanian deadlift,dumbbell,weight_reps,02052,5.0,single-leg RDL
-goblet-squat,Goblet squat,dumbbell,weight_reps,02052,5.0,
-dumbbell-squat,Dumbbell squat,dumbbell,weight_reps,02052,5.0,
-dumbbell-sumo-squat,Dumbbell sumo squat,dumbbell,weight_reps,02052,5.0,sumo squat
-dumbbell-lunge,Dumbbell lunge,dumbbell,weight_reps,02054,3.5,
-dumbbell-walking-lunge,Dumbbell walking lunge,dumbbell,weight_reps,02054,3.5,
-dumbbell-reverse-lunge,Dumbbell reverse lunge,dumbbell,weight_reps,02054,3.5,
-bulgarian-split-squat,Bulgarian split squat,dumbbell,weight_reps,02052,5.0,rear-foot elevated split squat
-dumbbell-step-up,Dumbbell step-up,dumbbell,weight_reps,02054,3.5,
-dumbbell-calf-raise,Dumbbell calf raise,dumbbell,weight_reps,02054,3.5,
-dumbbell-hip-thrust,Dumbbell hip thrust,dumbbell,weight_reps,02054,3.5,
-dumbbell-side-bend,Dumbbell side bend,dumbbell,weight_reps,02054,3.5,side bend
-dumbbell-wrist-curl,Dumbbell wrist curl,dumbbell,weight_reps,02054,3.5,wrist curl;forearm curl
-dumbbell-reverse-wrist-curl,Dumbbell reverse wrist curl,dumbbell,weight_reps,02054,3.5,reverse wrist curl
-dumbbell-thruster,Dumbbell thruster,dumbbell,weight_reps,02054,3.5,
-dumbbell-clean-and-press,Dumbbell clean and press,dumbbell,weight_reps,02054,3.5,
-weighted-russian-twist,Weighted Russian twist,dumbbell,weight_reps,02054,3.5,dumbbell Russian twist
-kettlebell-swing,Kettlebell swing,kettlebell,weight_reps,02058,9.8,Russian swing
-kettlebell-goblet-squat,Kettlebell goblet squat,kettlebell,weight_reps,02052,5.0,
-kettlebell-deadlift,Kettlebell deadlift,kettlebell,weight_reps,02052,5.0,
-kettlebell-front-squat,Kettlebell front squat,kettlebell,weight_reps,02052,5.0,
-kettlebell-single-leg-deadlift,Kettlebell single-leg deadlift,kettlebell,weight_reps,02052,5.0,
-kettlebell-clean,Kettlebell clean,kettlebell,weight_reps,02054,3.5,
-kettlebell-snatch,Kettlebell snatch,kettlebell,weight_reps,02054,3.5,
-kettlebell-press,Kettlebell press,kettlebell,weight_reps,02054,3.5,kettlebell shoulder press
-kettlebell-row,Kettlebell row,kettlebell,weight_reps,02054,3.5,
-turkish-get-up,Turkish get-up,kettlebell,weight_reps,02054,3.5,TGU
-kettlebell-halo,Kettlebell halo,kettlebell,weight_reps,02054,3.5,
-kettlebell-windmill,Kettlebell windmill,kettlebell,weight_reps,02054,3.5,
-kettlebell-thruster,Kettlebell thruster,kettlebell,weight_reps,02054,3.5,
-kettlebell-high-pull,Kettlebell high pull,kettlebell,weight_reps,02054,3.5,
-hack-squat,Hack squat,machine,weight_reps,02052,5.0,hack squat machine
-smith-machine-squat,Smith machine squat,machine,weight_reps,02052,5.0,
-smith-machine-bench-press,Smith machine bench press,machine,weight_reps,02054,3.5,
-pendulum-squat,Pendulum squat,machine,weight_reps,02052,5.0,
-v-squat,V-squat,machine,weight_reps,02052,5.0,
-leg-extension,Leg extension,machine,weight_reps,02054,3.5,quad extension
-lying-leg-curl,Lying leg curl,machine,weight_reps,02054,3.5,leg curl;hamstring curl
-seated-leg-curl,Seated leg curl,machine,weight_reps,02054,3.5,
-chest-press-machine,Chest press machine,machine,weight_reps,02054,3.5,machine chest press
-pec-deck,Pec deck,machine,weight_reps,02054,3.5,pec fly machine;butterfly machine;machine fly
-machine-shoulder-press,Machine shoulder press,machine,weight_reps,02054,3.5,shoulder press machine
-seated-row-machine,Seated row machine,machine,weight_reps,02054,3.5,machine row
-reverse-fly-machine,Reverse fly machine,machine,weight_reps,02054,3.5,rear delt machine
-seated-calf-raise,Seated calf raise,machine,weight_reps,02054,3.5,
-standing-calf-raise-machine,Standing calf raise machine,machine,weight_reps,02054,3.5,calf raise machine;standing calf raise
-hip-abduction-machine,Hip abduction machine,machine,weight_reps,02054,3.5,abductor machine;hip abduction
-hip-adduction-machine,Hip adduction machine,machine,weight_reps,02054,3.5,adductor machine;hip adduction
-glute-kickback-machine,Glute kickback machine,machine,weight_reps,02054,3.5,
-ab-crunch-machine,Ab crunch machine,machine,weight_reps,02054,3.5,machine crunch
-back-extension-machine,Back extension machine,machine,weight_reps,02054,3.5,lower back machine
-assisted-pull-up-machine,Assisted pull-up machine,machine,weight_reps,02054,3.5,assisted pull up;assisted chin-up
-machine-preacher-curl,Machine preacher curl,machine,weight_reps,02054,3.5,
-triceps-dip-machine,Triceps dip machine,machine,weight_reps,02054,3.5,dip machine
-single-arm-cable-row,Single-arm cable row,cable,weight_reps,02054,3.5,
-low-to-high-cable-fly,Low-to-high cable fly,cable,weight_reps,02054,3.5,
-triceps-pushdown,Triceps pushdown,cable,weight_reps,02054,3.5,tricep pushdown;cable pushdown;bar pushdown
-rope-triceps-pushdown,Rope triceps pushdown,cable,weight_reps,02054,3.5,rope pushdown
-cable-rope-hammer-curl,Cable rope hammer curl,cable,weight_reps,02054,3.5,rope hammer curl
-face-pull,Face pull,cable,weight_reps,02054,3.5,
-cable-lateral-raise,Cable lateral raise,cable,weight_reps,02054,3.5,
-cable-front-raise,Cable front raise,cable,weight_reps,02054,3.5,
-cable-upright-row,Cable upright row,cable,weight_reps,02054,3.5,
-cable-reverse-fly,Cable reverse fly,cable,weight_reps,02054,3.5,
-straight-arm-pulldown,Straight-arm pulldown,cable,weight_reps,02054,3.5,straight arm lat pulldown
-cable-crunch,Cable crunch,cable,weight_reps,02054,3.5,kneeling cable crunch
-cable-woodchopper,Cable woodchopper,cable,weight_reps,02054,3.5,woodchop;wood chopper
-cable-pull-through,Cable pull-through,cable,weight_reps,02054,3.5,
-cable-glute-kickback,Cable glute kickback,cable,weight_reps,02054,3.5,
-cable-shrug,Cable shrug,cable,weight_reps,02054,3.5,
-band-pull-apart,Band pull-apart,band,reps,02054,3.5,resistance band pull apart
-band-row,Band row,band,reps,02054,3.5,resistance band row
-band-chest-press,Band chest press,band,reps,02054,3.5,
-band-curl,Band curl,band,reps,02054,3.5,resistance band curl
-band-triceps-pushdown,Band triceps pushdown,band,reps,02054,3.5,
-band-shoulder-press,Band shoulder press,band,reps,02054,3.5,
-band-squat,Band squat,band,reps,02054,3.5,
-band-face-pull,Band face pull,band,reps,02054,3.5,
-band-good-morning,Band good morning,band,reps,02054,3.5,
-band-glute-bridge,Band glute bridge,band,reps,02054,3.5,
-pallof-press,Pallof press,band,reps,02054,3.5,anti-rotation press
-knee-push-up,Knee push-up,bodyweight,reps,02022,3.8,
-incline-push-up,Incline push-up,bodyweight,reps,02022,3.8,
-decline-push-up,Decline push-up,bodyweight,reps,02022,3.8,
-diamond-push-up,Diamond push-up,bodyweight,reps,02022,3.8,triangle push-up;close-grip push-up
-wide-push-up,Wide push-up,bodyweight,reps,02022,3.8,wide-grip push-up
-pike-push-up,Pike push-up,bodyweight,reps,02022,3.8,
-archer-push-up,Archer push-up,bodyweight,reps,02022,3.8,
-hindu-push-up,Hindu push-up,bodyweight,reps,02022,3.8,dand;dands
-wall-push-up,Wall push-up,bodyweight,reps,02056,3.0,
-wide-grip-pull-up,Wide-grip pull-up,bodyweight,reps,02022,3.8,
-neutral-grip-pull-up,Neutral-grip pull-up,bodyweight,reps,02022,3.8,
-parallel-bar-dip,Parallel bar dip,bodyweight,reps,02022,3.8,dips;dip;chest dip
-bench-dip,Bench dip,bodyweight,reps,02022,3.8,chair dip;triceps dip
-hindu-squat,Hindu squat,bodyweight,reps,02056,3.0,baithak;baithaks
-jump-squat,Jump squat,bodyweight,reps,02214,11.0,squat jump
-pistol-squat,Pistol squat,bodyweight,reps,02056,3.0,single-leg squat
-bodyweight-sumo-squat,Bodyweight sumo squat,bodyweight,reps,02056,3.0,
+barbell-front-squat,Barbell Front Squat,barbell,weight_reps,02052,5.0,front squat
+barbell-box-squat,Barbell Box Squat,barbell,weight_reps,02052,5.0,box squat
+barbell-overhead-squat,Barbell Overhead Squat,barbell,weight_reps,02052,5.0,overhead squat
+barbell-zercher-squat,Barbell Zercher Squat,barbell,weight_reps,02052,5.0,zercher squat
+barbell-split-squat,Barbell Split Squat,barbell,weight_reps,02052,5.0,
+deadlift,Deadlift,barbell,weight_reps,02052,5.0,barbell deadlift;conventional deadlift;DL
+sumo-deadlift,Sumo Deadlift,barbell,weight_reps,02052,5.0,
+romanian-deadlift,Romanian Deadlift,barbell,weight_reps,02052,5.0,RDL;barbell RDL
+stiff-leg-deadlift,Stiff-Leg Deadlift,barbell,weight_reps,02052,5.0,straight-leg deadlift
+rack-pull,Rack Pull,barbell,weight_reps,02052,5.0,
+barbell-incline-bench-press,Barbell Incline Bench Press,barbell,weight_reps,02054,3.5,incline bench press
+barbell-decline-bench-press,Barbell Decline Bench Press,barbell,weight_reps,02054,3.5,decline bench press
+close-grip-bench-press,Close-Grip Bench Press,barbell,weight_reps,02054,3.5,CGBP
+barbell-floor-press,Barbell Floor Press,barbell,weight_reps,02054,3.5,floor press
+push-press,Push Press,barbell,weight_reps,02054,3.5,
+pendlay-row,Pendlay Row,barbell,weight_reps,02054,3.5,
+barbell-curl,Barbell Curl,barbell,weight_reps,02054,3.5,bicep curl;biceps curl
+ez-bar-curl,EZ-Bar Curl,barbell,weight_reps,02054,3.5,EZ curl
+barbell-reverse-curl,Reverse Barbell Curl,barbell,weight_reps,02054,3.5,reverse curl;Barbell reverse curl
+barbell-preacher-curl,Barbell Preacher Curl,barbell,weight_reps,02054,3.5,preacher curl;EZ preacher curl
+skull-crusher,Skull Crusher,barbell,weight_reps,02054,3.5,lying triceps extension;French press
+barbell-upright-row,Barbell Upright Row,barbell,weight_reps,02054,3.5,upright row
+barbell-shrug,Barbell Shrug,barbell,weight_reps,02054,3.5,shrug;shrugs
+barbell-hip-thrust,Barbell Hip Thrust,barbell,weight_reps,02054,3.5,hip thrust
+barbell-glute-bridge,Barbell Glute Bridge,barbell,weight_reps,02054,3.5,
+good-morning,Good Morning,barbell,weight_reps,02054,3.5,
+barbell-thruster,Barbell Thruster,barbell,weight_reps,02054,3.5,thruster
+power-clean,Power Clean,barbell,weight_reps,02050,6.0,clean
+hang-clean,Hang Clean,barbell,weight_reps,02050,6.0,
+clean-and-jerk,Clean and Jerk,barbell,weight_reps,02050,6.0,
+dumbbell-incline-bench-press,Dumbbell Incline Bench Press,dumbbell,weight_reps,02054,3.5,incline dumbbell press
+dumbbell-decline-bench-press,Dumbbell Decline Bench Press,dumbbell,weight_reps,02054,3.5,decline dumbbell press
+dumbbell-floor-press,Dumbbell Floor Press,dumbbell,weight_reps,02054,3.5,
+dumbbell-incline-fly,Dumbbell Incline Fly,dumbbell,weight_reps,02054,3.5,incline fly
+dumbbell-pullover,Dumbbell Pullover,dumbbell,weight_reps,02054,3.5,pullover
+arnold-press,Arnold Press,dumbbell,weight_reps,02054,3.5,
+dumbbell-lateral-raise,Dumbbell Lateral Raise,dumbbell,weight_reps,02054,3.5,lateral raise;side raise;side lateral raise
+dumbbell-front-raise,Dumbbell Front Raise,dumbbell,weight_reps,02054,3.5,front raise
+dumbbell-upright-row,Dumbbell Upright Row,dumbbell,weight_reps,02054,3.5,
+dumbbell-shrug,Dumbbell Shrug,dumbbell,weight_reps,02054,3.5,
+hammer-curl,Hammer Curl,dumbbell,weight_reps,02054,3.5,dumbbell hammer curl
+concentration-curl,Concentration Curl,dumbbell,weight_reps,02054,3.5,
+dumbbell-incline-curl,Incline Dumbbell Curl,dumbbell,weight_reps,02054,3.5,incline curl;Dumbbell incline curl
+dumbbell-preacher-curl,Dumbbell Preacher Curl,dumbbell,weight_reps,02054,3.5,
+zottman-curl,Zottman Curl,dumbbell,weight_reps,02054,3.5,
+dumbbell-skull-crusher,Dumbbell Skull Crusher,dumbbell,weight_reps,02054,3.5,dumbbell lying triceps extension
+dumbbell-triceps-kickback,Dumbbell Triceps Kickback,dumbbell,weight_reps,02054,3.5,triceps kickback;tricep kickback
+one-arm-dumbbell-row,One-Arm Dumbbell Row,dumbbell,weight_reps,02054,3.5,dumbbell row;single-arm dumbbell row
+renegade-row,Renegade Row,dumbbell,weight_reps,02054,3.5,
+dumbbell-deadlift,Dumbbell Deadlift,dumbbell,weight_reps,02052,5.0,
+dumbbell-romanian-deadlift,Dumbbell Romanian Deadlift,dumbbell,weight_reps,02052,5.0,dumbbell RDL
+single-leg-romanian-deadlift,Single-Leg Romanian Deadlift,dumbbell,weight_reps,02052,5.0,single-leg RDL
+goblet-squat,Goblet Squat,dumbbell,weight_reps,02052,5.0,
+dumbbell-squat,Dumbbell Squat,dumbbell,weight_reps,02052,5.0,
+dumbbell-sumo-squat,Dumbbell Sumo Squat,dumbbell,weight_reps,02052,5.0,sumo squat
+dumbbell-lunge,Dumbbell Lunge,dumbbell,weight_reps,02054,3.5,
+dumbbell-walking-lunge,Dumbbell Walking Lunge,dumbbell,weight_reps,02054,3.5,
+dumbbell-reverse-lunge,Dumbbell Reverse Lunge,dumbbell,weight_reps,02054,3.5,
+bulgarian-split-squat,Bulgarian Split Squat,dumbbell,weight_reps,02052,5.0,rear-foot elevated split squat
+dumbbell-step-up,Dumbbell Step-Up,dumbbell,weight_reps,02054,3.5,
+dumbbell-calf-raise,Dumbbell Calf Raise,dumbbell,weight_reps,02054,3.5,
+dumbbell-hip-thrust,Dumbbell Hip Thrust,dumbbell,weight_reps,02054,3.5,
+dumbbell-side-bend,Dumbbell Side Bend,dumbbell,weight_reps,02054,3.5,side bend
+dumbbell-wrist-curl,Dumbbell Wrist Curl,dumbbell,weight_reps,02054,3.5,wrist curl;forearm curl
+dumbbell-reverse-wrist-curl,Reverse Dumbbell Wrist Curl,dumbbell,weight_reps,02054,3.5,reverse wrist curl;Dumbbell reverse wrist curl
+dumbbell-thruster,Dumbbell Thruster,dumbbell,weight_reps,02054,3.5,
+dumbbell-clean-and-press,Dumbbell Clean and Press,dumbbell,weight_reps,02054,3.5,
+weighted-russian-twist,Weighted Russian Twist,dumbbell,weight_reps,02054,3.5,dumbbell Russian twist
+kettlebell-swing,Kettlebell Swing,kettlebell,weight_reps,02058,9.8,Russian swing
+kettlebell-goblet-squat,Kettlebell Goblet Squat,kettlebell,weight_reps,02052,5.0,
+kettlebell-deadlift,Kettlebell Deadlift,kettlebell,weight_reps,02052,5.0,
+kettlebell-front-squat,Kettlebell Front Squat,kettlebell,weight_reps,02052,5.0,
+kettlebell-single-leg-deadlift,Single-Leg Kettlebell Deadlift,kettlebell,weight_reps,02052,5.0,Kettlebell single-leg deadlift
+kettlebell-clean,Kettlebell Clean,kettlebell,weight_reps,02054,3.5,
+kettlebell-snatch,Kettlebell Snatch,kettlebell,weight_reps,02054,3.5,
+kettlebell-press,Kettlebell Press,kettlebell,weight_reps,02054,3.5,kettlebell shoulder press
+kettlebell-row,Kettlebell Row,kettlebell,weight_reps,02054,3.5,
+turkish-get-up,Turkish Get-Up,kettlebell,weight_reps,02054,3.5,TGU
+kettlebell-halo,Kettlebell Halo,kettlebell,weight_reps,02054,3.5,
+kettlebell-windmill,Kettlebell Windmill,kettlebell,weight_reps,02054,3.5,
+kettlebell-thruster,Kettlebell Thruster,kettlebell,weight_reps,02054,3.5,
+kettlebell-high-pull,Kettlebell High Pull,kettlebell,weight_reps,02054,3.5,
+hack-squat,Hack Squat,machine,weight_reps,02052,5.0,hack squat machine
+smith-machine-squat,Smith Machine Squat,machine,weight_reps,02052,5.0,
+smith-machine-bench-press,Smith Machine Bench Press,machine,weight_reps,02054,3.5,
+pendulum-squat,Pendulum Squat,machine,weight_reps,02052,5.0,
+v-squat,V-Squat,machine,weight_reps,02052,5.0,
+leg-extension,Leg Extension,machine,weight_reps,02054,3.5,quad extension
+lying-leg-curl,Lying Leg Curl,machine,weight_reps,02054,3.5,leg curl;hamstring curl
+seated-leg-curl,Seated Leg Curl,machine,weight_reps,02054,3.5,
+chest-press-machine,Chest Press Machine,machine,weight_reps,02054,3.5,machine chest press
+pec-deck,Pec Deck,machine,weight_reps,02054,3.5,pec fly machine;butterfly machine;machine fly
+machine-shoulder-press,Machine Shoulder Press,machine,weight_reps,02054,3.5,shoulder press machine
+seated-row-machine,Seated Row Machine,machine,weight_reps,02054,3.5,machine row
+reverse-fly-machine,Reverse Fly Machine,machine,weight_reps,02054,3.5,rear delt machine
+seated-calf-raise,Seated Calf Raise,machine,weight_reps,02054,3.5,
+standing-calf-raise-machine,Standing Calf Raise Machine,machine,weight_reps,02054,3.5,calf raise machine;standing calf raise
+hip-abduction-machine,Hip Abduction Machine,machine,weight_reps,02054,3.5,abductor machine;hip abduction
+hip-adduction-machine,Hip Adduction Machine,machine,weight_reps,02054,3.5,adductor machine;hip adduction
+glute-kickback-machine,Glute Kickback Machine,machine,weight_reps,02054,3.5,
+ab-crunch-machine,Ab Crunch Machine,machine,weight_reps,02054,3.5,machine crunch
+back-extension-machine,Back Extension Machine,machine,weight_reps,02054,3.5,lower back machine
+assisted-pull-up-machine,Assisted Pull-Up Machine,machine,weight_reps,02054,3.5,assisted pull up;assisted chin-up
+machine-preacher-curl,Machine Preacher Curl,machine,weight_reps,02054,3.5,
+triceps-dip-machine,Triceps Dip Machine,machine,weight_reps,02054,3.5,dip machine
+single-arm-cable-row,Single-Arm Cable Row,cable,weight_reps,02054,3.5,
+low-to-high-cable-fly,Low-to-High Cable Fly,cable,weight_reps,02054,3.5,
+triceps-pushdown,Triceps Pushdown,cable,weight_reps,02054,3.5,tricep pushdown;cable pushdown;bar pushdown
+rope-triceps-pushdown,Triceps Rope Pushdown,cable,weight_reps,02054,3.5,rope pushdown;Rope triceps pushdown
+cable-rope-hammer-curl,Cable Rope Hammer Curl,cable,weight_reps,02054,3.5,rope hammer curl
+face-pull,Face Pull,cable,weight_reps,02054,3.5,
+cable-lateral-raise,Cable Lateral Raise,cable,weight_reps,02054,3.5,
+cable-front-raise,Cable Front Raise,cable,weight_reps,02054,3.5,
+cable-upright-row,Cable Upright Row,cable,weight_reps,02054,3.5,
+cable-reverse-fly,Cable Reverse Fly,cable,weight_reps,02054,3.5,
+straight-arm-pulldown,Straight-Arm Pulldown,cable,weight_reps,02054,3.5,straight arm lat pulldown
+cable-crunch,Cable Crunch,cable,weight_reps,02054,3.5,kneeling cable crunch
+cable-woodchopper,Cable Woodchopper,cable,weight_reps,02054,3.5,woodchop;wood chopper
+cable-pull-through,Cable Pull-Through,cable,weight_reps,02054,3.5,
+cable-glute-kickback,Cable Glute Kickback,cable,weight_reps,02054,3.5,
+cable-shrug,Cable Shrug,cable,weight_reps,02054,3.5,
+band-pull-apart,Band Pull-Apart,band,reps,02054,3.5,resistance band pull apart
+band-row,Band Row,band,reps,02054,3.5,resistance band row
+band-chest-press,Band Chest Press,band,reps,02054,3.5,
+band-curl,Band Curl,band,reps,02054,3.5,resistance band curl
+band-triceps-pushdown,Band Triceps Pushdown,band,reps,02054,3.5,
+band-shoulder-press,Band Shoulder Press,band,reps,02054,3.5,
+band-squat,Band Squat,band,reps,02054,3.5,
+band-face-pull,Band Face Pull,band,reps,02054,3.5,
+band-good-morning,Band Good Morning,band,reps,02054,3.5,
+band-glute-bridge,Band Glute Bridge,band,reps,02054,3.5,
+pallof-press,Pallof Press,band,reps,02054,3.5,anti-rotation press
+knee-push-up,Knee Push-Up,bodyweight,reps,02022,3.8,
+incline-push-up,Incline Push-Up,bodyweight,reps,02022,3.8,
+decline-push-up,Decline Push-Up,bodyweight,reps,02022,3.8,
+diamond-push-up,Diamond Push-Up,bodyweight,reps,02022,3.8,triangle push-up;close-grip push-up
+wide-push-up,Wide Push-Up,bodyweight,reps,02022,3.8,wide-grip push-up
+pike-push-up,Pike Push-Up,bodyweight,reps,02022,3.8,
+archer-push-up,Archer Push-Up,bodyweight,reps,02022,3.8,
+hindu-push-up,Hindu Push-Up,bodyweight,reps,02022,3.8,dand;dands;Hindu dand
+wall-push-up,Wall Push-Up,bodyweight,reps,02056,3.0,
+wide-grip-pull-up,Wide-Grip Pull-Up,bodyweight,reps,02022,3.8,
+neutral-grip-pull-up,Neutral-Grip Pull-Up,bodyweight,reps,02022,3.8,
+parallel-bar-dip,Parallel Bar Dip,bodyweight,reps,02022,3.8,dips;dip;chest dip
+bench-dip,Bench Dip,bodyweight,reps,02022,3.8,chair dip;triceps dip
+hindu-squat,Hindu Squat,bodyweight,reps,02056,3.0,baithak;baithaks;bethak
+jump-squat,Jump Squat,bodyweight,reps,02214,11.0,squat jump
+pistol-squat,Pistol Squat,bodyweight,reps,02056,3.0,single-leg squat
+bodyweight-sumo-squat,Bodyweight Sumo Squat,bodyweight,reps,02056,3.0,
 lunge,Lunge,bodyweight,reps,02022,3.8,lunges;forward lunge
-walking-lunge,Walking lunge,bodyweight,reps,02022,3.8,
-reverse-lunge,Reverse lunge,bodyweight,reps,02022,3.8,
-jumping-lunge,Jumping lunge,bodyweight,reps,02214,11.0,lunge jump;split jump
-glute-bridge,Glute bridge,bodyweight,reps,02056,3.0,hip bridge
-single-leg-glute-bridge,Single-leg glute bridge,bodyweight,reps,02056,3.0,
-bodyweight-calf-raise,Bodyweight calf raise,bodyweight,reps,02056,3.0,calf raises
-donkey-kick,Donkey kick,bodyweight,reps,02056,3.0,
-fire-hydrant,Fire hydrant,bodyweight,reps,02056,3.0,
+walking-lunge,Walking Lunge,bodyweight,reps,02022,3.8,
+reverse-lunge,Reverse Lunge,bodyweight,reps,02022,3.8,
+jumping-lunge,Jumping Lunge,bodyweight,reps,02214,11.0,lunge jump;split jump
+glute-bridge,Glute Bridge,bodyweight,reps,02056,3.0,hip bridge
+single-leg-glute-bridge,Single-Leg Glute Bridge,bodyweight,reps,02056,3.0,
+bodyweight-calf-raise,Bodyweight Calf Raise,bodyweight,reps,02056,3.0,calf raises
+donkey-kick,Donkey Kick,bodyweight,reps,02056,3.0,
+fire-hydrant,Fire Hydrant,bodyweight,reps,02056,3.0,
 crunch,Crunch,bodyweight,reps,02024,2.8,crunches;ab crunch
-bicycle-crunch,Bicycle crunch,bodyweight,reps,02024,2.8,
-reverse-crunch,Reverse crunch,bodyweight,reps,02024,2.8,
-sit-up,Sit-up,bodyweight,reps,02022,3.8,situps
-v-up,V-up,bodyweight,reps,02024,2.8,
-lying-leg-raise,Lying leg raise,bodyweight,reps,02024,2.8,leg raise;leg raises
-hanging-leg-raise,Hanging leg raise,bodyweight,reps,02022,3.8,
-hanging-knee-raise,Hanging knee raise,bodyweight,reps,02022,3.8,
-toes-to-bar,Toes to bar,bodyweight,reps,02022,3.8,T2B
-flutter-kicks,Flutter kicks,bodyweight,reps,02024,2.8,
-russian-twist,Russian twist,bodyweight,reps,02024,2.8,
-mountain-climber,Mountain climber,bodyweight,reps,02214,11.0,mountain climbers
+bicycle-crunch,Bicycle Crunch,bodyweight,reps,02024,2.8,
+reverse-crunch,Reverse Crunch,bodyweight,reps,02024,2.8,
+sit-up,Sit-Up,bodyweight,reps,02022,3.8,situps
+v-up,V-Up,bodyweight,reps,02024,2.8,
+lying-leg-raise,Lying Leg Raise,bodyweight,reps,02024,2.8,leg raise;leg raises
+hanging-leg-raise,Hanging Leg Raise,bodyweight,reps,02022,3.8,
+hanging-knee-raise,Hanging Knee Raise,bodyweight,reps,02022,3.8,
+toes-to-bar,Toes to Bar,bodyweight,reps,02022,3.8,T2B
+flutter-kicks,Flutter Kicks,bodyweight,reps,02024,2.8,
+russian-twist,Russian Twist,bodyweight,reps,02024,2.8,
+mountain-climber,Mountain Climber,bodyweight,reps,02214,11.0,mountain climbers
 burpee,Burpee,bodyweight,reps,02020,7.5,burpees
-jumping-jack,Jumping jack,bodyweight,reps,02020,7.5,jumping jacks;star jump
-high-knees,High knees,bodyweight,reps,02020,7.5,
-tuck-jump,Tuck jump,bodyweight,reps,02214,11.0,
-box-jump,Box jump,bodyweight,reps,02214,11.0,
+jumping-jack,Jumping Jack,bodyweight,reps,02020,7.5,jumping jacks;star jump
+high-knees,High Knees,bodyweight,reps,02020,7.5,
+tuck-jump,Tuck Jump,bodyweight,reps,02214,11.0,Tuck Jumps
+box-jump,Box Jump,bodyweight,reps,02214,11.0,
 superman,Superman,bodyweight,reps,02024,2.8,
-bird-dog,Bird dog,bodyweight,reps,02024,2.8,
-dead-bug,Dead bug,bodyweight,reps,02024,2.8,
-back-extension,Back extension,bodyweight,reps,02030,3.5,hyperextension;Roman chair
+bird-dog,Bird Dog,bodyweight,reps,02024,2.8,
+dead-bug,Dead Bug,bodyweight,reps,02024,2.8,
+back-extension,Back Extension,bodyweight,reps,02030,3.5,hyperextension;Roman chair
 inchworm,Inchworm,bodyweight,reps,02022,3.8,
-bear-crawl,Bear crawl,bodyweight,reps,02020,7.5,
-high-plank,High plank,bodyweight,time,02024,2.8,straight-arm plank
-side-plank,Side plank,bodyweight,time,02024,2.8,
-hollow-body-hold,Hollow body hold,bodyweight,time,02024,2.8,hollow hold
-wall-sit,Wall sit,bodyweight,time,02056,3.0,wall squat
-dead-hang,Dead hang,bodyweight,time,02024,2.8,bar hang
-l-sit,L-sit,bodyweight,time,02024,2.8,
-glute-bridge-hold,Glute bridge hold,bodyweight,time,02056,3.0,
-superman-hold,Superman hold,bodyweight,time,02024,2.8,
-battle-ropes,Battle ropes,other,time,02020,7.5,battling ropes;battle rope
-farmers-walk,Farmer's walk,dumbbell,weight_time,17019,6.5,farmer's carry;farmers carry
-kettlebell-farmers-carry,Kettlebell farmer's carry,kettlebell,weight_time,17019,6.5,
-suitcase-carry,Suitcase carry,dumbbell,weight_time,17018,4.5,
-overhead-carry,Overhead carry,dumbbell,weight_time,17019,6.5,waiter walk
-sandbag-carry,Sandbag carry,other,weight_time,17019,6.5,
-weighted-plank,Weighted plank,other,weight_time,02024,2.8,plate plank
-weighted-wall-sit,Weighted wall sit,other,weight_time,02056,3.0,
+bear-crawl,Bear Crawl,bodyweight,reps,02020,7.5,
+high-plank,High Plank,bodyweight,time,02024,2.8,straight-arm plank
+side-plank,Side Plank,bodyweight,time,02024,2.8,
+hollow-body-hold,Hollow Body Hold,bodyweight,time,02024,2.8,hollow hold
+wall-sit,Wall Sit,bodyweight,time,02056,3.0,wall squat
+dead-hang,Dead Hang,bodyweight,time,02024,2.8,bar hang
+l-sit,L-Sit,bodyweight,time,02024,2.8,
+glute-bridge-hold,Glute Bridge Hold,bodyweight,time,02056,3.0,
+superman-hold,Superman Hold,bodyweight,time,02024,2.8,
+battle-ropes,Battle Ropes,other,time,02020,7.5,battling ropes;battle rope
+farmers-walk,Farmer's Walk,dumbbell,weight_time,17019,6.5,farmer's carry
+kettlebell-farmers-carry,Kettlebell Farmer's Carry,kettlebell,weight_time,17019,6.5,
+suitcase-carry,Suitcase Carry,dumbbell,weight_time,17018,4.5,
+overhead-carry,Overhead Carry,dumbbell,weight_time,17019,6.5,waiter walk
+sandbag-carry,Sandbag Carry,other,weight_time,17019,6.5,
+weighted-plank,Weighted Plank,other,weight_time,02024,2.8,plate plank
+weighted-wall-sit,Weighted Wall Sit,other,weight_time,02056,3.0,
 running,Running,cardio,distance_time,12145,10.5,run;outdoor run
 jogging,Jogging,cardio,distance_time,12020,7.5,jog
 walking,Walking,cardio,distance_time,17255,4.0,walk;morning walk;evening walk
-brisk-walking,Brisk walking,cardio,distance_time,17200,4.8,power walk;fast walk
-race-walking,Race walking,cardio,distance_time,17110,6.5,
-nordic-walking,Nordic walking,cardio,distance_time,17302,4.3,
-cross-country-running,Cross-country running,cardio,distance_time,12140,9.3,trail running
+brisk-walking,Brisk Walking,cardio,distance_time,17200,4.8,power walk;fast walk
+race-walking,Race Walking,cardio,distance_time,17110,6.5,
+nordic-walking,Nordic Walking,cardio,distance_time,17302,4.3,
+cross-country-running,Cross-Country Running,cardio,distance_time,12140,9.3,trail running
 hiking,Hiking,cardio,distance_time,17080,6.0,hike
 trekking,Trekking,cardio,distance_time,17012,7.8,trek;backpacking
 cycling,Cycling,cardio,distance_time,01014,7.0,bicycling;bike ride;cycle
-mountain-biking,Mountain biking,cardio,distance_time,01009,8.5,MTB
+mountain-biking,Mountain Biking,cardio,distance_time,01009,8.5,MTB
 swimming,Swimming,cardio,distance_time,18310,6.0,swim
 breaststroke,Breaststroke,cardio,distance_time,18265,5.3,
 backstroke,Backstroke,cardio,distance_time,18255,4.8,
-butterfly-stroke,Butterfly stroke,cardio,distance_time,18270,13.8,butterfly swimming
-boat-rowing,Boat rowing,cardio,distance_time,18070,3.5,canoeing
+butterfly-stroke,Butterfly Stroke,cardio,distance_time,18270,13.8,butterfly swimming
+boat-rowing,Boat Rowing,cardio,distance_time,18070,3.5,canoeing
 kayaking,Kayaking,cardio,distance_time,18100,5.0,
-roller-skating,Roller skating,cardio,distance_time,15590,7.0,skating
-inline-skating,Inline skating,cardio,distance_time,15591,7.5,rollerblading
-treadmill-running,Treadmill running,cardio,treadmill,12145,10.5,treadmill run;treadmill jog
-treadmill-walking,Treadmill walking,cardio,treadmill,17358,4.8,treadmill walk
-incline-walk,Incline walk,cardio,treadmill,17035,7.0,incline treadmill walk;treadmill incline walk
-exercise-bike,Exercise bike,cardio,cardio_machine,01200,6.8,stationary bike;cycle machine;stationary cycling;gym cycle
-spin-class,Spin class,cardio,cardio_machine,01270,9.0,spinning;indoor cycling
-ski-erg,Ski erg,cardio,cardio_machine,02080,6.8,ski machine
-air-bike,Air bike,cardio,cardio_machine,01200,6.8,assault bike;fan bike
+roller-skating,Roller Skating,cardio,distance_time,15590,7.0,skating
+inline-skating,Inline Skating,cardio,distance_time,15591,7.5,rollerblading
+treadmill-running,Treadmill Running,cardio,treadmill,12145,10.5,treadmill run;treadmill jog
+treadmill-walking,Treadmill Walking,cardio,treadmill,17358,4.8,treadmill walk
+incline-walk,Incline Walk,cardio,treadmill,17035,7.0,incline treadmill walk;treadmill incline walk
+exercise-bike,Exercise Bike,cardio,cardio_machine,01200,6.8,stationary bike;cycle machine;stationary cycling;gym cycle
+spin-class,Spin Class,cardio,cardio_machine,01270,9.0,spinning;indoor cycling
+ski-erg,Ski Erg,cardio,cardio_machine,02080,6.8,ski machine
+air-bike,Air Bike,cardio,cardio_machine,01200,6.8,assault bike;fan bike
 skipping,Skipping,cardio,time_only,02068,11.0,jump rope;rope skipping;skipping rope
-spot-jogging,Spot jogging,cardio,time_only,12025,4.8,jogging in place;on the spot jogging
-shuttle-run,Shuttle run,cardio,time_only,02078,11.0,shuttle running
-stair-climbing,Stair climbing,cardio,time_only,17131,6.8,climbing stairs;stairs
+spot-jogging,Spot Jogging,cardio,time_only,12025,4.8,jogging in place;on the spot jogging
+shuttle-run,Shuttle Run,cardio,time_only,02078,11.0,shuttle running
+stair-climbing,Stair Climbing,cardio,time_only,17131,6.8,climbing stairs;stairs
 yoga,Yoga,yoga,time_only,02175,2.3,yogasana;asana
-hatha-yoga,Hatha yoga,yoga,time_only,02150,2.3,
-power-yoga,Power yoga,yoga,time_only,02160,4.0,
-vinyasa-yoga,Vinyasa yoga,yoga,time_only,02185,2.7,
-hot-yoga,Hot yoga,yoga,time_only,02155,3.0,Bikram yoga
+hatha-yoga,Hatha Yoga,yoga,time_only,02150,2.3,
+power-yoga,Power Yoga,yoga,time_only,02160,4.0,
+vinyasa-yoga,Vinyasa Yoga,yoga,time_only,02185,2.7,
+hot-yoga,Hot Yoga,yoga,time_only,02155,3.0,Bikram yoga
 stretching,Stretching,yoga,time_only,02101,2.3,stretch;stretches
 pilates,Pilates,yoga,time_only,02105,2.8,
 mat-pilates,Mat Pilates,yoga,time_only,02103,1.8,
-tai-chi,Tai chi,yoga,time_only,15670,3.3,qigong
+tai-chi,Tai Chi,yoga,time_only,15670,3.3,qigong
 zumba,Zumba,other,time_only,02310,6.5,
 aerobics,Aerobics,other,time_only,02000,7.3,aerobic exercise
-step-aerobics,Step aerobics,other,time_only,02004,7.8,step class
+step-aerobics,Step Aerobics,other,time_only,02004,7.8,step class
 hiit,HIIT,other,time_only,02214,11.0,high intensity interval training;Tabata
-circuit-training,Circuit training,other,time_only,02035,5.0,circuit
-bodyweight-circuit,Bodyweight circuit,other,time_only,02032,6.0,
-functional-fitness-workout,Functional fitness workout,other,time_only,02040,7.5,WOD;metcon;CrossFit
-boot-camp-workout,Boot camp workout,other,time_only,02008,5.0,bootcamp
+circuit-training,Circuit Training,other,time_only,02035,5.0,circuit
+bodyweight-circuit,Bodyweight Circuit,other,time_only,02032,6.0,
+functional-fitness-workout,Functional Fitness Workout,other,time_only,02040,7.5,WOD;metcon;CrossFit
+boot-camp-workout,Boot Camp Workout,other,time_only,02008,5.0,bootcamp
 hooping,Hooping,other,time_only,02230,5.8,hula hoop
 trampoline,Trampoline,other,time_only,15700,6.3,trampolining;rebounder
-water-aerobics,Water aerobics,other,time_only,18355,5.5,aqua aerobics;aqua fitness
-bollywood-dance,Bollywood dance,other,time_only,03025,4.5,filmi dance
-indian-classical-dance,Indian classical dance,other,time_only,03025,4.5,Bharatanatyam;Kathak;Odissi;Kuchipudi
+water-aerobics,Water Aerobics,other,time_only,18355,5.5,aqua aerobics;aqua fitness
+bollywood-dance,Bollywood Dance,other,time_only,03025,4.5,filmi dance
+indian-classical-dance,Indian Classical Dance,other,time_only,03025,4.5,Bharatanatyam;Kathak;Odissi;Kuchipudi
 bhangra,Bhangra,other,time_only,03033,5.0,
 garba,Garba,other,time_only,03033,5.0,dandiya
-salsa-dancing,Salsa dancing,other,time_only,03090,4.8,salsa
-ballroom-dancing,Ballroom dancing,other,time_only,03042,6.0,waltz;foxtrot
-contemporary-dance,Contemporary dance,other,time_only,03070,3.8,
-shadow-boxing,Shadow boxing,sport,time_only,15125,9.3,
-punching-bag,Punching bag,sport,time_only,15110,5.8,heavy bag;boxing bag
-boxing-sparring,Boxing sparring,sport,time_only,15120,7.8,sparring
+salsa-dancing,Salsa Dancing,other,time_only,03090,4.8,salsa
+ballroom-dancing,Ballroom Dancing,other,time_only,03042,6.0,waltz;foxtrot
+contemporary-dance,Contemporary Dance,other,time_only,03070,3.8,
+shadow-boxing,Shadow Boxing,sport,time_only,15125,9.3,
+punching-bag,Punching Bag,sport,time_only,15110,5.8,heavy bag;boxing bag
+boxing-sparring,Boxing Sparring,sport,time_only,15120,7.8,sparring
 boxing,Boxing,sport,time_only,15100,12.3,boxing match
 kickboxing,Kickboxing,sport,time_only,15457,7.3,
-martial-arts,Martial arts,sport,time_only,15430,10.3,karate;taekwondo;kung fu
+martial-arts,Martial Arts,sport,time_only,15430,10.3,kung fu
 judo,Judo,sport,time_only,15433,11.3,
 wrestling,Wrestling,sport,time_only,15730,6.0,kushti;pehlwani
 badminton,Badminton,sport,time_only,15030,5.5,shuttle;shuttlecock
-badminton-match,Badminton match,sport,time_only,15025,9.0,competitive badminton
+badminton-match,Badminton Match,sport,time_only,15025,9.0,competitive badminton
 cricket,Cricket,sport,time_only,15150,4.8,batting;bowling;nets
 football,Football,sport,time_only,15610,7.0,soccer
-football-match,Football match,sport,time_only,15605,9.5,competitive football
+football-match,Football Match,sport,time_only,15605,9.5,competitive football
 basketball,Basketball,sport,time_only,15055,7.5,
 volleyball,Volleyball,sport,time_only,15710,4.0,
-beach-volleyball,Beach volleyball,sport,time_only,15725,8.0,
+beach-volleyball,Beach Volleyball,sport,time_only,15725,8.0,
 tennis,Tennis,sport,time_only,15675,6.8,lawn tennis
-tennis-singles,Tennis singles,sport,time_only,15690,8.0,
-tennis-doubles,Tennis doubles,sport,time_only,15685,4.5,
-table-tennis,Table tennis,sport,time_only,15660,4.0,ping pong;TT
+tennis-singles,Tennis Singles,sport,time_only,15690,8.0,
+tennis-doubles,Tennis Doubles,sport,time_only,15685,4.5,
+table-tennis,Table Tennis,sport,time_only,15660,4.0,ping pong;TT
 squash,Squash,sport,time_only,15652,7.3,
 hockey,Hockey,sport,time_only,15350,7.8,field hockey
 handball,Handball,sport,time_only,15330,8.0,
 kabaddi,Kabaddi,sport,time_only,,,
-kho-kho,Kho-kho,sport,time_only,,,
+kho-kho,Kho-Kho,sport,time_only,,,
 golf,Golf,sport,time_only,15255,4.5,
-rock-climbing,Rock climbing,sport,time_only,15533,8.0,climbing
+rock-climbing,Rock Climbing,sport,time_only,15533,8.0,climbing
 bouldering,Bouldering,sport,time_only,15534,8.8,
 skateboarding,Skateboarding,sport,time_only,15580,5.0,
 frisbee,Frisbee,sport,time_only,15240,3.0,
-ultimate-frisbee,Ultimate frisbee,sport,time_only,15250,8.0,ultimate
+ultimate-frisbee,Ultimate Frisbee,sport,time_only,15250,8.0,ultimate
 gymnastics,Gymnastics,sport,time_only,15300,3.8,
 archery,Archery,sport,time_only,15010,4.3,
+pickleball,Pickleball,sport,time_only,,,
+padel,Padel,sport,time_only,,,padel tennis
+rugby,Rugby,sport,time_only,15560,8.3,rugby union;rugby league
+baseball,Baseball,sport,time_only,15620,5.0,softball
+surfing,Surfing,sport,time_only,18220,3.0,bodyboarding
+brazilian-jiu-jitsu,Brazilian Jiu-Jitsu,sport,time_only,15430,10.3,BJJ;jiu-jitsu;grappling
+muay-thai,Muay Thai,sport,time_only,15430,10.3,Thai boxing
+karate,Karate,sport,time_only,15430,10.3,
+taekwondo,Taekwondo,sport,time_only,15430,10.3,
+downhill-skiing,Downhill Skiing,sport,time_only,19160,6.3,alpine skiing;skiing;snowboarding

@@ -41,3 +41,6 @@ report.xml
 # Source PDFs read for the food data: never committed, because of their publishers' terms. The
 # originals are kept outside the repository; docs/sources/README.md lists them with their hashes.
 docs/sources/*.pdf
+
+# exercises:backup and exercises:refresh (D-128): copies of the database's exercise tables, kept on the PC
+backups/

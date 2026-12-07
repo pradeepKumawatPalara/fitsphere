@@ -1,5 +1,5 @@
 row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,aliases,near_duplicate,note
-1,Barbell,Chest,Barbell Flat Bench Press,new,barbell-flat-bench-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,Barbell bench press;bench press;flat bench press,replaces our Barbell bench press,
+1,Barbell,Chest,Barbell Flat Bench Press,new,barbell-flat-bench-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,Barbell bench press;bench press;flat bench press;BB bench,replaces our Barbell bench press,
 2,Barbell,Chest,Barbell Incline Bench Press,"in our list as Barbell incline bench press, gets this place",barbell-incline-bench-press,barbell,weight_reps,as in our list,02054,3.5,,,
 3,Barbell,Chest,Barbell Decline Bench Press,"in our list as Barbell decline bench press, gets this place",barbell-decline-bench-press,barbell,weight_reps,as in our list,02054,3.5,,,
 4,Barbell,Chest,Close-Grip Bench Press,"in our list as Close-grip bench press, gets this place",close-grip-bench-press,barbell,weight_reps,as in our list,02054,3.5,,,
@@ -19,7 +19,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 18,Barbell,Chest,Bench Press with Chains,new,bench-press-with-chains,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 19,Barbell,Chest,Bench Press with Bands,new,bench-press-with-bands,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 20,Barbell,Chest,Slingshot Bench Press,new,slingshot-bench-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-21,Barbell,Shoulders,Overhead Press (Standing Military Press),new,overhead-press-standing-military-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,Overhead press;OHP;military press;barbell shoulder press;standing press,replaces our Overhead press,
+21,Barbell,Shoulders,Overhead Press (Standing Military Press),new,overhead-press-standing-military-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,Overhead press;OHP;military press;barbell shoulder press;standing press;strict press;shoulder press barbell,replaces our Overhead press,
 22,Barbell,Shoulders,Seated Barbell Shoulder Press,new,seated-barbell-shoulder-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 23,Barbell,Shoulders,Push Press,"in our list as Push press, gets this place",push-press,barbell,weight_reps,as in our list,02054,3.5,,,
 24,Barbell,Shoulders,Behind-the-Neck Press,new,behind-the-neck-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -103,7 +103,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 102,Barbell,Arms,Barbell Curl,"in our list as Barbell curl, gets this place",barbell-curl,barbell,weight_reps,as in our list,02054,3.5,,,
 103,Barbell,Arms,Wide-Grip Barbell Curl,new,wide-grip-barbell-curl,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 104,Barbell,Arms,Close-Grip Barbell Curl,new,close-grip-barbell-curl,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-105,Barbell,Arms,Reverse Barbell Curl,new,reverse-barbell-curl,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
+105,Barbell,Arms,Reverse Barbell Curl,"in our list as Reverse Barbell Curl, gets this place",barbell-reverse-curl,barbell,weight_reps,as in our list,02054,3.5,,,merged into our Reverse Barbell Curl (trainer audit 2026-12-07)
 106,Barbell,Arms,Drag Curl,new,drag-curl,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 107,Barbell,Arms,Barbell Preacher Curl,"in our list as Barbell preacher curl, gets this place",barbell-preacher-curl,barbell,weight_reps,as in our list,02054,3.5,,,
 108,Barbell,Arms,Spider Curl (Barbell),new,spider-curl-barbell,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -173,7 +173,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 172,Olympic Weightlifting,Clean Family,Split Clean,new,split-clean,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
 173,Olympic Weightlifting,Clean Family,Clean from Low Hang,new,clean-from-low-hang,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
 174,Olympic Weightlifting,Clean Family,Clean Shrug,new,clean-shrug,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
-175,Olympic Weightlifting,Clean Family,Squat Clean Thruster (Cluster),new,squat-clean-thruster-cluster,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
+175,Olympic Weightlifting,Clean Family,Squat Clean Thruster (Cluster),new,squat-clean-thruster-cluster,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,Cluster (Squat Clean Thruster),,
 176,Olympic Weightlifting,Clean Family,Hang Squat Clean,new,hang-squat-clean,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
 177,Olympic Weightlifting,Jerk Family,Split Jerk,new,split-jerk,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
 178,Olympic Weightlifting,Jerk Family,Push Jerk,new,push-jerk,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
@@ -210,7 +210,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 209,Dumbbell,Chest,Reverse-Grip Dumbbell Press,new,reverse-grip-dumbbell-press,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 210,Dumbbell,Chest,Low-to-High Dumbbell Fly,new,low-to-high-dumbbell-fly,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 211,Dumbbell,Chest,Svend Press (Dumbbell),new,svend-press-dumbbell,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-212,Dumbbell,Chest,Dumbbell Press on Stability Ball,new,dumbbell-press-on-stability-ball,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
+212,Dumbbell,Chest,Dumbbell Press on Stability Ball,new,dumbbell-press-on-stability-ball,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,Stability Ball Dumbbell Press,,
 213,Dumbbell,Chest,Dumbbell Around-the-World,new,dumbbell-around-the-world,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 214,Dumbbell,Shoulders,Seated Dumbbell Shoulder Press,new,seated-dumbbell-shoulder-press,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,Dumbbell shoulder press;seated dumbbell press;dumbbell overhead press,replaces our Dumbbell shoulder press (found by hand),
 215,Dumbbell,Shoulders,Standing Dumbbell Shoulder Press,new,standing-dumbbell-shoulder-press,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,kept apart from our Dumbbell shoulder press: another exercise or a variant of it,
@@ -289,7 +289,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 288,Dumbbell,Biceps,Seated Dumbbell Curl,new,seated-dumbbell-curl,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 289,Dumbbell,Biceps,Hammer Curl,"in our list as Hammer curl, gets this place",hammer-curl,dumbbell,weight_reps,as in our list,02054,3.5,,,
 290,Dumbbell,Biceps,Cross-Body Hammer Curl,new,cross-body-hammer-curl,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-291,Dumbbell,Biceps,Incline Dumbbell Curl,new,incline-dumbbell-curl,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
+291,Dumbbell,Biceps,Incline Dumbbell Curl,"in our list as Incline Dumbbell Curl, gets this place",dumbbell-incline-curl,dumbbell,weight_reps,as in our list,02054,3.5,,,merged into our Incline Dumbbell Curl (trainer audit 2026-12-07)
 292,Dumbbell,Biceps,Concentration Curl,"in our list as Concentration curl, gets this place",concentration-curl,dumbbell,weight_reps,as in our list,02054,3.5,,,
 293,Dumbbell,Biceps,Dumbbell Preacher Curl,"in our list as Dumbbell preacher curl, gets this place",dumbbell-preacher-curl,dumbbell,weight_reps,as in our list,02054,3.5,,,
 294,Dumbbell,Biceps,Spider Curl (Dumbbell),new,spider-curl-dumbbell,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -311,7 +311,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 310,Dumbbell,Triceps,Rolling Dumbbell Triceps Extension,new,rolling-dumbbell-triceps-extension,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 311,Dumbbell,Triceps,Cross-Body Triceps Extension,new,cross-body-triceps-extension,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 312,Dumbbell,Forearms,Dumbbell Wrist Curl,"in our list as Dumbbell wrist curl, gets this place",dumbbell-wrist-curl,dumbbell,weight_reps,as in our list,02054,3.5,,,
-313,Dumbbell,Forearms,Reverse Dumbbell Wrist Curl,new,reverse-dumbbell-wrist-curl,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
+313,Dumbbell,Forearms,Reverse Dumbbell Wrist Curl,"in our list as Reverse Dumbbell Wrist Curl, gets this place",dumbbell-reverse-wrist-curl,dumbbell,weight_reps,as in our list,02054,3.5,,,merged into our Reverse Dumbbell Wrist Curl (trainer audit 2026-12-07)
 314,Dumbbell,Forearms,Dumbbell Wrist Rotation (Pronation/Supination),new,dumbbell-wrist-rotation-pronation-supination,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 315,Dumbbell,Forearms,Dumbbell Radial Deviation,new,dumbbell-radial-deviation,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 316,Dumbbell,Forearms,Dumbbell Ulnar Deviation,new,dumbbell-ulnar-deviation,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -350,7 +350,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 349,Dumbbell,Full Body,Dumbbell Windmill,new,dumbbell-windmill,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 350,Dumbbell,Full Body,Dumbbell Ground-to-Overhead,new,dumbbell-ground-to-overhead,dumbbell,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
 351,Kettlebell,Ballistic,Two-Hand Kettlebell Swing (Russian),new,two-hand-kettlebell-swing-russian,kettlebell,weight_reps,lifted: reps and a weight each set,02058,9.8,,,
-352,Kettlebell,Ballistic,American Kettlebell Swing,new,american-kettlebell-swing,kettlebell,weight_reps,lifted: reps and a weight each set,02058,9.8,,,
+352,Kettlebell,Ballistic,American Kettlebell Swing,new,american-kettlebell-swing,kettlebell,weight_reps,lifted: reps and a weight each set,02058,9.8,Kettlebell Swing (American),,
 353,Kettlebell,Ballistic,Single-Arm Kettlebell Swing,new,single-arm-kettlebell-swing,kettlebell,weight_reps,lifted: reps and a weight each set,02058,9.8,,,
 354,Kettlebell,Ballistic,Hand-to-Hand Swing,new,hand-to-hand-swing,kettlebell,weight_reps,lifted: reps and a weight each set,02058,9.8,,,
 355,Kettlebell,Ballistic,Double Kettlebell Swing,new,double-kettlebell-swing,kettlebell,weight_reps,lifted: reps and a weight each set,02058,9.8,,,
@@ -373,7 +373,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 372,Kettlebell,Grinds,Kettlebell Racked Lunge,new,kettlebell-racked-lunge,kettlebell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 373,Kettlebell,Grinds,Kettlebell Overhead Lunge,new,kettlebell-overhead-lunge,kettlebell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 374,Kettlebell,Grinds,Kettlebell Deadlift,"in our list as Kettlebell deadlift, gets this place",kettlebell-deadlift,kettlebell,weight_reps,as in our list,02052,5.0,,,
-375,Kettlebell,Grinds,Single-Leg Kettlebell Deadlift,new,single-leg-kettlebell-deadlift,kettlebell,weight_reps,lifted: reps and a weight each set,02052,5.0,,,
+375,Kettlebell,Grinds,Single-Leg Kettlebell Deadlift,"in our list as Single-Leg Kettlebell Deadlift, gets this place",kettlebell-single-leg-deadlift,kettlebell,weight_reps,as in our list,02052,5.0,,,merged into our Single-Leg Kettlebell Deadlift (trainer audit 2026-12-07)
 376,Kettlebell,Grinds,Kettlebell Sumo Deadlift,new,kettlebell-sumo-deadlift,kettlebell,weight_reps,lifted: reps and a weight each set,02052,5.0,,,
 377,Kettlebell,Grinds,Kettlebell Suitcase Deadlift,new,kettlebell-suitcase-deadlift,kettlebell,weight_reps,lifted: reps and a weight each set,02052,5.0,,,
 378,Kettlebell,Grinds,Kettlebell Military Press,new,kettlebell-military-press,kettlebell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -480,7 +480,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 479,Cable,Biceps,Cable Concentration Curl,new,cable-concentration-curl,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 480,Cable,Biceps,Cable Reverse Curl,new,cable-reverse-curl,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 481,Cable,Biceps,Cable Drag Curl,new,cable-drag-curl,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-482,Cable,Triceps,Triceps Rope Pushdown,new,triceps-rope-pushdown,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
+482,Cable,Triceps,Triceps Rope Pushdown,"in our list as Triceps Rope Pushdown, gets this place",rope-triceps-pushdown,cable,weight_reps,as in our list,02054,3.5,,,merged into our Triceps Rope Pushdown (trainer audit 2026-12-07)
 483,Cable,Triceps,Straight-Bar Pushdown,new,straight-bar-pushdown,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 484,Cable,Triceps,V-Bar Pushdown,new,v-bar-pushdown,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 485,Cable,Triceps,Reverse-Grip Pushdown,new,reverse-grip-pushdown,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -746,7 +746,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 745,Bodyweight / Calisthenics,Push,Elevated Pike Push-Up,new,elevated-pike-push-up,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 746,Bodyweight / Calisthenics,Push,Handstand Push-Up (Wall),new,handstand-push-up-wall,bodyweight,reps,bodyweight: reps each set,,,Handstand push-up;HSPU,replaces our Handstand push-up,
 747,Bodyweight / Calisthenics,Push,Freestanding Handstand Push-Up,new,freestanding-handstand-push-up,bodyweight,reps,bodyweight: reps each set,,,,,
-748,Bodyweight / Calisthenics,Push,Deficit Handstand Push-Up,new,deficit-handstand-push-up,bodyweight,reps,bodyweight: reps each set,,,,,
+748,Bodyweight / Calisthenics,Push,Deficit Handstand Push-Up,new,deficit-handstand-push-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,Deficit HSPU,,
 749,Bodyweight / Calisthenics,Push,Archer Push-Up,"in our list as Archer push-up, gets this place",archer-push-up,bodyweight,reps,as in our list,02022,3.8,,,
 750,Bodyweight / Calisthenics,Push,One-Arm Push-Up,new,one-arm-push-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
 751,Bodyweight / Calisthenics,Push,Clap Push-Up,new,clap-push-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
@@ -795,7 +795,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 794,Bodyweight / Calisthenics,Pull,Kipping Pull-Up,new,kipping-pull-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
 795,Bodyweight / Calisthenics,Pull,Butterfly Pull-Up,new,butterfly-pull-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
 796,Bodyweight / Calisthenics,Pull,Chest-to-Bar Pull-Up,new,chest-to-bar-pull-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
-797,Bodyweight / Calisthenics,Pull,Muscle-Up (Bar),new,muscle-up-bar,bodyweight,reps,bodyweight: reps each set,02022,3.8,Muscle-up,replaces our Muscle-up,
+797,Bodyweight / Calisthenics,Pull,Bar Muscle-Up,new,muscle-up-bar,bodyweight,reps,bodyweight: reps each set,02022,3.8,Muscle-up;Muscle-Up (Bar),replaces our Muscle-up,
 798,Bodyweight / Calisthenics,Pull,Strict Bar Muscle-Up,new,strict-bar-muscle-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
 799,Bodyweight / Calisthenics,Pull,Behind-the-Neck Pull-Up,new,behind-the-neck-pull-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
 800,Bodyweight / Calisthenics,Pull,Clapping Pull-Up,new,clapping-pull-up,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
@@ -922,8 +922,8 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 921,Core / Abs,Flexion,Frog Crunch,new,frog-crunch,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 922,Core / Abs,Flexion,Double Crunch,new,double-crunch,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 923,Core / Abs,Flexion,Stability Ball Crunch,new,stability-ball-crunch,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
-924,Core / Abs,Flexion,Ab Wheel Rollout (Kneeling),new,ab-wheel-rollout-kneeling,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
-925,Core / Abs,Flexion,Ab Wheel Rollout (Standing),new,ab-wheel-rollout-standing,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
+924,Core / Abs,Flexion,Ab Wheel Rollout (Kneeling),new,ab-wheel-rollout-kneeling,bodyweight,reps,bodyweight: reps each set,02024,2.8,Ab Wheel Kneeling Rollout,,
+925,Core / Abs,Flexion,Ab Wheel Rollout (Standing),new,ab-wheel-rollout-standing,bodyweight,reps,bodyweight: reps each set,02024,2.8,Ab Wheel Standing Rollout,,
 926,Core / Abs,Flexion,Dragon Flag,repeat of row 879,dragon-flag,bodyweight,reps,as row 879,02024,2.8,,,
 927,Core / Abs,Flexion,Candlestick,new,candlestick,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 928,Core / Abs,Flexion,Sit-Up with Twist,new,sit-up-with-twist,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
@@ -955,7 +955,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 954,Core / Abs,Anti-Extension / Plank,Copenhagen Plank,new,copenhagen-plank,bodyweight,time,a hold or balance: a time each set,02024,2.8,,,
 955,Core / Abs,Anti-Extension / Plank,Plank Shoulder Tap,new,plank-shoulder-tap,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 956,Core / Abs,Anti-Extension / Plank,Plank Up-Down (Up and Down),new,plank-up-down-up-and-down,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
-957,Core / Abs,Anti-Extension / Plank,Plank Jack,new,plank-jack,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
+957,Core / Abs,Anti-Extension / Plank,Plank Jack,new,plank-jack,bodyweight,reps,bodyweight: reps each set,02024,2.8,Plank Jacks,,
 958,Core / Abs,Anti-Extension / Plank,Plank Knee-to-Elbow,new,plank-knee-to-elbow,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 959,Core / Abs,Anti-Extension / Plank,Plank Walk-Out,new,plank-walk-out,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 960,Core / Abs,Anti-Extension / Plank,Plank with Arm Reach,new,plank-with-arm-reach,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
@@ -965,7 +965,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 964,Core / Abs,Anti-Extension / Plank,Bear Plank (Hover),new,bear-plank-hover,bodyweight,time,a hold or balance: a time each set,02024,2.8,,,
 965,Core / Abs,Anti-Extension / Plank,Dead Bug,"in our list as Dead bug, gets this place",dead-bug,bodyweight,reps,as in our list,02024,2.8,,,
 966,Core / Abs,Anti-Extension / Plank,Bird Dog,"in our list as Bird dog, gets this place",bird-dog,bodyweight,reps,as in our list,02024,2.8,,,
-967,Core / Abs,Anti-Extension / Plank,Stir the Pot (Stability Ball),new,stir-the-pot-stability-ball,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
+967,Core / Abs,Anti-Extension / Plank,Stir the Pot (Stability Ball),new,stir-the-pot-stability-ball,bodyweight,reps,bodyweight: reps each set,02024,2.8,Stability Ball Stir the Pot,,
 968,Core / Abs,Anti-Extension / Plank,Body Saw,new,body-saw,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 969,Core / Abs,Anti-Extension / Plank,Hollow Body Hold,"in our list as Hollow body hold, gets this place",hollow-body-hold,bodyweight,time,as in our list,02024,2.8,,,
 970,Core / Abs,Anti-Extension / Plank,Star Plank,new,star-plank,bodyweight,time,a hold or balance: a time each set,02024,2.8,,,
@@ -1065,14 +1065,14 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1064,CrossFit / Functional Fitness,Gymnastics,Kipping Pull-Up,repeat of row 794,kipping-pull-up,bodyweight,reps,as row 794,02022,3.8,,,
 1065,CrossFit / Functional Fitness,Gymnastics,Butterfly Pull-Up,repeat of row 795,butterfly-pull-up,bodyweight,reps,as row 795,02022,3.8,,,
 1066,CrossFit / Functional Fitness,Gymnastics,Chest-to-Bar Pull-Up,repeat of row 796,chest-to-bar-pull-up,bodyweight,reps,as row 796,02022,3.8,,,
-1067,CrossFit / Functional Fitness,Gymnastics,Bar Muscle-Up,new,bar-muscle-up,other,reps,bodyweight: reps each set,02022,3.8,,,
+1067,CrossFit / Functional Fitness,Gymnastics,Bar Muscle-Up,repeat of row 797,muscle-up-bar,bodyweight,reps,as row 797,02022,3.8,,,merged into Muscle-Up (Bar) (trainer audit 2026-12-07)
 1068,CrossFit / Functional Fitness,Gymnastics,Ring Muscle-Up,new,ring-muscle-up,other,reps,bodyweight: reps each set,02022,3.8,,,
 1069,CrossFit / Functional Fitness,Gymnastics,Strict Ring Muscle-Up,new,strict-ring-muscle-up,other,reps,bodyweight: reps each set,02022,3.8,,,
 1070,CrossFit / Functional Fitness,Gymnastics,Toes-to-Bar,"in our list as Toes to bar, gets this place",toes-to-bar,bodyweight,reps,as in our list,02022,3.8,,,
 1071,CrossFit / Functional Fitness,Gymnastics,Knees-to-Elbows,repeat of row 936,knees-to-elbows,bodyweight,reps,as row 936,02024,2.8,,,
 1072,CrossFit / Functional Fitness,Gymnastics,Handstand Push-Up (Kipping),new,handstand-push-up-kipping,other,reps,bodyweight: reps each set,02022,3.8,,kept apart from our Handstand push-up: another exercise or a variant of it,
 1073,CrossFit / Functional Fitness,Gymnastics,Strict Handstand Push-Up,new,strict-handstand-push-up,other,reps,bodyweight: reps each set,02022,3.8,,,
-1074,CrossFit / Functional Fitness,Gymnastics,Deficit HSPU,new,deficit-hspu,other,reps,bodyweight: reps each set,02022,3.8,,,
+1074,CrossFit / Functional Fitness,Gymnastics,Deficit HSPU,repeat of row 748,deficit-handstand-push-up,bodyweight,reps,as row 748,,,,,merged into Deficit Handstand Push-Up (trainer audit 2026-12-07)
 1075,CrossFit / Functional Fitness,Gymnastics,Handstand Walk,repeat of row 860,handstand-walk,bodyweight,time,as row 860,,,,,
 1076,CrossFit / Functional Fitness,Gymnastics,Wall Walk,repeat of row 877,wall-walk,bodyweight,reps,as row 877,02022,3.8,,,
 1077,CrossFit / Functional Fitness,Gymnastics,Ring Dip,repeat of row 773,ring-dip,bodyweight,reps,as row 773,02022,3.8,,,
@@ -1103,7 +1103,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1102,CrossFit / Functional Fitness,Monostructural,Shuttle Run,"in our list as Shuttle run, gets this place",shuttle-run,cardio,time_only,as in our list,02078,11.0,,,
 1103,CrossFit / Functional Fitness,Weightlifting & Loaded,Thruster,"in our list as Barbell thruster, gets this place",barbell-thruster,barbell,weight_reps,as in our list,02054,3.5,,,
 1104,CrossFit / Functional Fitness,Weightlifting & Loaded,Wall Ball Shot,new,wall-ball-shot,other,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-1105,CrossFit / Functional Fitness,Weightlifting & Loaded,Cluster (Squat Clean Thruster),new,cluster-squat-clean-thruster,other,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
+1105,CrossFit / Functional Fitness,Weightlifting & Loaded,Cluster (Squat Clean Thruster),repeat of row 175,squat-clean-thruster-cluster,barbell,weight_reps,as row 175,02050,6.0,,,merged into Squat Clean Thruster (Cluster) (trainer audit 2026-12-07)
 1106,CrossFit / Functional Fitness,Weightlifting & Loaded,Sumo Deadlift High Pull (SDHP),new,sumo-deadlift-high-pull-sdhp,other,weight_reps,lifted: reps and a weight each set,02052,5.0,,,
 1107,CrossFit / Functional Fitness,Weightlifting & Loaded,Shoulder-to-Overhead,new,shoulder-to-overhead,other,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
 1108,CrossFit / Functional Fitness,Weightlifting & Loaded,Ground-to-Overhead,new,ground-to-overhead,other,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
@@ -1119,7 +1119,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1118,CrossFit / Functional Fitness,Weightlifting & Loaded,Dumbbell Snatch,repeat of row 336,dumbbell-snatch-single-arm,dumbbell,weight_reps,as row 336,02050,6.0,,,
 1119,CrossFit / Functional Fitness,Weightlifting & Loaded,Devil Press,repeat of row 341,devil-press,dumbbell,weight_reps,as row 341,02054,3.5,,,
 1120,CrossFit / Functional Fitness,Weightlifting & Loaded,Dumbbell Box Step-Over,repeat of row 345,dumbbell-box-step-over,dumbbell,weight_reps,as row 345,02054,3.5,,,
-1121,CrossFit / Functional Fitness,Weightlifting & Loaded,Kettlebell Swing (American),new,kettlebell-swing-american,other,weight_reps,lifted: reps and a weight each set,02058,9.8,,kept apart from our Kettlebell swing: another exercise or a variant of it,
+1121,CrossFit / Functional Fitness,Weightlifting & Loaded,Kettlebell Swing (American),repeat of row 352,american-kettlebell-swing,kettlebell,weight_reps,as row 352,02058,9.8,,kept apart from our Kettlebell swing: another exercise or a variant of it,merged into American Kettlebell Swing (trainer audit 2026-12-07)
 1122,CrossFit / Functional Fitness,Weightlifting & Loaded,Overhead Walking Lunge,new,overhead-walking-lunge,other,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 1123,CrossFit / Functional Fitness,Weightlifting & Loaded,Front-Rack Lunge,repeat of row 82,front-rack-lunge,barbell,weight_reps,as row 82,02054,3.5,,,
 1124,CrossFit / Functional Fitness,Weightlifting & Loaded,Sandbag Clean,new,sandbag-clean,other,weight_reps,lifted: reps and a weight each set,02050,6.0,,,
@@ -1246,7 +1246,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1245,Sandbag / Strongman,Strongman,Keg Load,new,keg-load,other,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
 1246,Sandbag / Strongman,Strongman,Husafell Stone Carry,new,husafell-stone-carry,other,weight_time,"carried, pushed or pulled: a weight and a time",17019,6.5,,,
 1247,Sandbag / Strongman,Strongman,Circus Dumbbell Press,new,circus-dumbbell-press,other,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
-1248,Sandbag / Strongman,Strongman,Hand-Over-Hand Rope Pull,new,hand-over-hand-rope-pull,other,weight_time,"carried, pushed or pulled: a weight and a time",02054,3.5,,,
+1248,Sandbag / Strongman,Strongman,Hand-Over-Hand Rope Pull,new,hand-over-hand-rope-pull,other,weight_time,"carried, pushed or pulled: a weight and a time",02054,3.5,Rope Pull (Hand-Over-Hand),,
 1249,Sandbag / Strongman,Strongman,Arm-Over-Arm Sled Pull,new,arm-over-arm-sled-pull,other,weight_time,"carried, pushed or pulled: a weight and a time",,,,,
 1250,Sandbag / Strongman,Strongman,Super Yoke,new,super-yoke,other,weight_time,"carried, pushed or pulled: a weight and a time",17019,6.5,,,
 1251,Sandbag / Strongman,Strongman,Fingal's Fingers,new,fingals-fingers,other,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -1293,7 +1293,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1292,Battle Rope,,Seated Russian Twist Wave,new,seated-russian-twist-wave,other,time,a time each set,02020,7.5,,,
 1293,Battle Rope,,Rope Hip Toss,new,rope-hip-toss,other,time,a time each set,02020,7.5,,,
 1294,Battle Rope,,Rope Grappler Throw,new,rope-grappler-throw,other,time,a time each set,02020,7.5,,,
-1295,Battle Rope,,Rope Pull (Hand-Over-Hand),new,rope-pull-hand-over-hand,other,time,a time each set,02020,7.5,,,
+1295,Battle Rope,,Rope Pull (Hand-Over-Hand),repeat of row 1248,hand-over-hand-rope-pull,other,weight_time,as row 1248,02054,3.5,,,merged into Hand-Over-Hand Rope Pull (trainer audit 2026-12-07)
 1296,Battle Rope,,Rope Outside Circles with Jump,new,rope-outside-circles-with-jump,other,time,a time each set,02020,7.5,,,
 1297,Battle Rope,,Shuffle Wave,new,shuffle-wave,other,time,a time each set,02020,7.5,,,
 1298,Battle Rope,,Tsunami / Alternating Jump Slam,new,tsunami-alternating-jump-slam,other,time,a time each set,02020,7.5,,,
@@ -1431,10 +1431,10 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1430,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Back Extension,new,stability-ball-back-extension,other,reps,bodyweight: reps each set,02030,3.5,,,
 1431,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Wall Squat,new,stability-ball-wall-squat,other,reps,bodyweight: reps each set,02056,3.0,,,
 1432,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Plank,new,stability-ball-plank,other,time,a hold or balance: a time each set,02024,2.8,,,
-1433,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Stir the Pot,new,stability-ball-stir-the-pot,other,reps,bodyweight: reps each set,02024,2.8,,,
+1433,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Stir the Pot,repeat of row 967,stir-the-pot-stability-ball,bodyweight,reps,as row 967,02024,2.8,,,merged into Stir the Pot (Stability Ball) (trainer audit 2026-12-07)
 1434,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Rollout,new,stability-ball-rollout,other,reps,bodyweight: reps each set,02024,2.8,,,
 1435,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Push-Up,new,stability-ball-push-up,other,reps,bodyweight: reps each set,02022,3.8,,,
-1436,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Dumbbell Press,new,stability-ball-dumbbell-press,other,reps,bodyweight: reps each set,02022,3.8,,,
+1436,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Dumbbell Press,repeat of row 212,dumbbell-press-on-stability-ball,dumbbell,weight_reps,as row 212,02054,3.5,,,merged into Dumbbell Press on Stability Ball (trainer audit 2026-12-07)
 1437,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Pass (V-Up),new,stability-ball-pass-v-up,other,reps,bodyweight: reps each set,02024,2.8,,,
 1438,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Russian Twist,new,stability-ball-russian-twist,other,reps,bodyweight: reps each set,02024,2.8,,,
 1439,Stability Ball / BOSU / Balance,Stability Ball,Stability Ball Reverse Hyper,new,stability-ball-reverse-hyper,other,reps,bodyweight: reps each set,02030,3.5,,,
@@ -1476,8 +1476,8 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1475,Sliders / Core Discs / Ab Wheel,,Slider Skater,new,slider-skater,bodyweight,reps,bodyweight: reps each set,02214,11.0,,,
 1476,Sliders / Core Discs / Ab Wheel,,Slider Walk-Out,new,slider-walk-out,bodyweight,reps,bodyweight: reps each set,02022,3.8,,,
 1477,Sliders / Core Discs / Ab Wheel,,Slider Oblique Pike,new,slider-oblique-pike,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
-1478,Sliders / Core Discs / Ab Wheel,,Ab Wheel Kneeling Rollout,new,ab-wheel-kneeling-rollout,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
-1479,Sliders / Core Discs / Ab Wheel,,Ab Wheel Standing Rollout,new,ab-wheel-standing-rollout,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
+1478,Sliders / Core Discs / Ab Wheel,,Ab Wheel Kneeling Rollout,repeat of row 924,ab-wheel-rollout-kneeling,bodyweight,reps,as row 924,02024,2.8,,,merged into Ab Wheel Rollout (Kneeling) (trainer audit 2026-12-07)
+1479,Sliders / Core Discs / Ab Wheel,,Ab Wheel Standing Rollout,repeat of row 925,ab-wheel-rollout-standing,bodyweight,reps,as row 925,02024,2.8,,,merged into Ab Wheel Rollout (Standing) (trainer audit 2026-12-07)
 1480,Sliders / Core Discs / Ab Wheel,,Ab Wheel Oblique Rollout,new,ab-wheel-oblique-rollout,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 1481,Sliders / Core Discs / Ab Wheel,,Ab Wheel Pike,new,ab-wheel-pike,bodyweight,reps,bodyweight: reps each set,02024,2.8,,,
 1482,Clubs / Mace / Steel Mace,,Mace 360 (Mill),new,mace-360-mill,other,weight_reps,lifted: reps and a weight each set,02054,3.5,,,
@@ -1608,7 +1608,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1607,Aerobic / Floor Cardio,,Power Skip,new,power-skip,cardio,time,rounds: a time each,02214,11.0,,,
 1608,Aerobic / Floor Cardio,,Frog Hops,new,frog-hops,cardio,time,rounds: a time each,02214,11.0,,,
 1609,Aerobic / Floor Cardio,,Bunny Hops,new,bunny-hops,cardio,time,rounds: a time each,02214,11.0,,,
-1610,Aerobic / Floor Cardio,,Tuck Jumps,new,tuck-jumps,cardio,time,rounds: a time each,02214,11.0,,,
+1610,Aerobic / Floor Cardio,,Tuck Jumps,"in our list as Tuck Jump, gets this place",tuck-jump,bodyweight,reps,as in our list,02214,11.0,,,merged into our Tuck Jump (trainer audit 2026-12-07)
 1611,Aerobic / Floor Cardio,,Burpees,"in our list as Burpee, gets this place",burpee,bodyweight,reps,as in our list,02020,7.5,,,
 1612,Aerobic / Floor Cardio,,Squat Thrusts,new,squat-thrusts,cardio,time,rounds: a time each,02020,7.5,,,
 1613,Aerobic / Floor Cardio,,Shadow Boxing,"in our list as Shadow boxing, gets this place",shadow-boxing,sport,time_only,as in our list,15125,9.3,,,
@@ -1616,7 +1616,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1615,Aerobic / Floor Cardio,,Punch Jacks,new,punch-jacks,cardio,time,rounds: a time each,02020,7.5,,,
 1616,Aerobic / Floor Cardio,,Lateral Step-Outs,new,lateral-step-outs,cardio,time,rounds: a time each,,,,,
 1617,Aerobic / Floor Cardio,,Speed Bag Arms,new,speed-bag-arms,cardio,time,rounds: a time each,,,,,
-1618,Aerobic / Floor Cardio,,Plank Jacks,new,plank-jacks,cardio,time,rounds: a time each,02020,7.5,,,
+1618,Aerobic / Floor Cardio,,Plank Jacks,repeat of row 957,plank-jack,bodyweight,reps,as row 957,02024,2.8,,,merged into Plank Jack (trainer audit 2026-12-07)
 1619,Aerobic / Floor Cardio,,Invisible Jump Rope,new,invisible-jump-rope,cardio,time,rounds: a time each,02068,11.0,,,
 1620,Aerobic / Floor Cardio,,Toe Taps (Step / Bench),new,toe-taps-step-bench,cardio,time,rounds: a time each,,,,,
 1621,Aerobic / Floor Cardio,,Wall Climbers,new,wall-climbers,cardio,time,rounds: a time each,02020,7.5,,,
@@ -1857,7 +1857,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1856,Mobility / Stretching,Recovery / Soft Tissue,Diaphragmatic Breathing,new,diaphragmatic-breathing,yoga,time,held: a time each set,,,,,
 1857,Mobility / Stretching,Recovery / Soft Tissue,90/90 Breathing,new,90-90-breathing,yoga,time,held: a time each set,,,,,
 1858,Mobility / Stretching,Recovery / Soft Tissue,Box Breathing,new,box-breathing,yoga,time,held: a time each set,,,,,
-1859,Yoga,Standing,Mountain Pose (Tadasana),new,mountain-pose-tadasana,yoga,time,held: a time each set,02175,2.3,,,
+1859,Yoga,Standing,Mountain Pose (Tadasana),new,mountain-pose-tadasana,yoga,time,held: a time each set,02175,2.3,Tadasana,,
 1860,Yoga,Standing,Chair Pose (Utkatasana),new,chair-pose-utkatasana,yoga,time,held: a time each set,02175,2.3,,,
 1861,Yoga,Standing,Warrior 1 (Virabhadrasana I),new,warrior-1-virabhadrasana-i,yoga,time,held: a time each set,02175,2.3,,,"renamed from ""Warrior I (Virabhadrasana I)"": search counts a doubled letter once, so ""II"" would be ""I"""
 1862,Yoga,Standing,Warrior 2 (Virabhadrasana II),new,warrior-2-virabhadrasana-ii,yoga,time,held: a time each set,02175,2.3,,,"renamed from ""Warrior II (Virabhadrasana II)"": search counts a doubled letter once, so ""II"" would be ""I"""
@@ -1868,7 +1868,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1867,Yoga,Standing,Extended Side Angle,new,extended-side-angle,yoga,time,held: a time each set,02175,2.3,,,
 1868,Yoga,Standing,Revolved Side Angle,new,revolved-side-angle,yoga,time,held: a time each set,02175,2.3,,,
 1869,Yoga,Standing,Half Moon (Ardha Chandrasana),new,half-moon-ardha-chandrasana,yoga,time,held: a time each set,02175,2.3,,,
-1870,Yoga,Standing,Tree Pose (Vrksasana),new,tree-pose-vrksasana,yoga,time,held: a time each set,02175,2.3,,,
+1870,Yoga,Standing,Tree Pose (Vrksasana),new,tree-pose-vrksasana,yoga,time,held: a time each set,02175,2.3,Vrikshasana;Vrksasana,,
 1871,Yoga,Standing,Eagle Pose (Garudasana),new,eagle-pose-garudasana,yoga,time,held: a time each set,02175,2.3,,,
 1872,Yoga,Standing,Dancer's Pose (Natarajasana),new,dancers-pose-natarajasana,yoga,time,held: a time each set,02175,2.3,,,
 1873,Yoga,Standing,Standing Forward Fold (Uttanasana),new,standing-forward-fold-uttanasana,yoga,time,held: a time each set,02175,2.3,,,
@@ -1881,14 +1881,14 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1880,Yoga,Standing,Crescent Lunge,new,crescent-lunge,yoga,time,held: a time each set,02175,2.3,,,
 1881,Yoga,Standing,Extended Hand-to-Big-Toe Pose,new,extended-hand-to-big-toe-pose,yoga,time,held: a time each set,02175,2.3,,,
 1882,Yoga,Standing,Standing Split,new,standing-split,yoga,time,held: a time each set,02175,2.3,,,
-1883,Yoga,Floor / Seated,Downward-Facing Dog,new,downward-facing-dog,yoga,time,held: a time each set,02175,2.3,,,
+1883,Yoga,Floor / Seated,Downward-Facing Dog,new,downward-facing-dog,yoga,time,held: a time each set,02175,2.3,downward dog;down dog;Adho Mukha Svanasana,,
 1884,Yoga,Floor / Seated,Upward-Facing Dog,new,upward-facing-dog,yoga,time,held: a time each set,02175,2.3,,,
-1885,Yoga,Floor / Seated,Cobra (Bhujangasana),new,cobra-bhujangasana,yoga,time,held: a time each set,02175,2.3,,,
+1885,Yoga,Floor / Seated,Cobra (Bhujangasana),new,cobra-bhujangasana,yoga,time,held: a time each set,02175,2.3,Bhujangasana,,
 1886,Yoga,Floor / Seated,Sphinx Pose,new,sphinx-pose,yoga,time,held: a time each set,02175,2.3,,,
 1887,Yoga,Floor / Seated,Chaturanga,new,chaturanga,yoga,time,held: a time each set,02175,2.3,,,
-1888,Yoga,Floor / Seated,Plank Pose,new,plank-pose,yoga,time,held: a time each set,02175,2.3,,,
+1888,Yoga,Floor / Seated,Plank Pose,new,plank-pose,yoga,time,held: a time each set,02175,2.3,Phalakasana,,
 1889,Yoga,Floor / Seated,Side Plank (Vasisthasana),new,side-plank-vasisthasana,yoga,time,held: a time each set,02175,2.3,,kept apart from our Side plank: another exercise or a variant of it,
-1890,Yoga,Floor / Seated,Child's Pose (Balasana),new,childs-pose-balasana,yoga,time,held: a time each set,02175,2.3,,,
+1890,Yoga,Floor / Seated,Child's Pose (Balasana),new,childs-pose-balasana,yoga,time,held: a time each set,02175,2.3,Balasana;child pose,,
 1891,Yoga,Floor / Seated,Cat-Cow (Marjaryasana-Bitilasana),new,cat-cow-marjaryasana-bitilasana,yoga,time,held: a time each set,02175,2.3,,,
 1892,Yoga,Floor / Seated,Staff Pose (Dandasana),new,staff-pose-dandasana,yoga,time,held: a time each set,02175,2.3,,,
 1893,Yoga,Floor / Seated,Seated Forward Bend (Paschimottanasana),new,seated-forward-bend-paschimottanasana,yoga,time,held: a time each set,02175,2.3,,,
@@ -1899,10 +1899,10 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1898,Yoga,Floor / Seated,Lotus (Padmasana),new,lotus-padmasana,yoga,time,held: a time each set,02175,2.3,,,
 1899,Yoga,Floor / Seated,Easy Pose (Sukhasana),new,easy-pose-sukhasana,yoga,time,held: a time each set,02175,2.3,,,
 1900,Yoga,Floor / Seated,Half Lord of the Fishes (Ardha Matsyendrasana),new,half-lord-of-the-fishes-ardha-matsyendrasana,yoga,time,held: a time each set,02175,2.3,,,
-1901,Yoga,Floor / Seated,Boat Pose (Navasana),new,boat-pose-navasana,yoga,time,held: a time each set,02175,2.3,,,
+1901,Yoga,Floor / Seated,Boat Pose (Navasana),new,boat-pose-navasana,yoga,time,held: a time each set,02175,2.3,Navasana,,
 1902,Yoga,Floor / Seated,Pigeon (Eka Pada Rajakapotasana),new,pigeon-eka-pada-rajakapotasana,yoga,time,held: a time each set,02175,2.3,,,
 1903,Yoga,Floor / Seated,Camel (Ustrasana),new,camel-ustrasana,yoga,time,held: a time each set,02175,2.3,,,
-1904,Yoga,Floor / Seated,Bridge (Setu Bandha),new,bridge-setu-bandha,yoga,time,held: a time each set,02175,2.3,,,
+1904,Yoga,Floor / Seated,Bridge (Setu Bandha),new,bridge-setu-bandha,yoga,time,held: a time each set,02175,2.3,Setu Bandhasana,,
 1905,Yoga,Floor / Seated,Wheel (Urdhva Dhanurasana),new,wheel-urdhva-dhanurasana,yoga,time,held: a time each set,02175,2.3,,,
 1906,Yoga,Floor / Seated,Bow (Dhanurasana),new,bow-dhanurasana,yoga,time,held: a time each set,02175,2.3,,,
 1907,Yoga,Floor / Seated,Locust (Salabhasana),new,locust-salabhasana,yoga,time,held: a time each set,02175,2.3,,,
@@ -1921,7 +1921,7 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1920,Yoga,Floor / Seated,Happy Baby (Ananda Balasana),new,happy-baby-ananda-balasana,yoga,time,held: a time each set,02175,2.3,,,
 1921,Yoga,Floor / Seated,Legs-Up-the-Wall (Viparita Karani),new,legs-up-the-wall-viparita-karani,yoga,time,held: a time each set,02175,2.3,,,
 1922,Yoga,Floor / Seated,Supine Twist,repeat of row 987,supine-twist,bodyweight,reps,as row 987,02024,2.8,,,
-1923,Yoga,Floor / Seated,Corpse Pose (Savasana),new,corpse-pose-savasana,yoga,time,held: a time each set,02175,2.3,,,
+1923,Yoga,Floor / Seated,Corpse Pose (Savasana),new,corpse-pose-savasana,yoga,time,held: a time each set,02175,2.3,Savasana;Shavasana,,
 1924,Yoga,Floor / Seated,Wild Thing,new,wild-thing,yoga,time,held: a time each set,02175,2.3,,,
 1925,Yoga,Floor / Seated,Reverse Table Top,new,reverse-table-top,yoga,time,held: a time each set,02175,2.3,,,
 1926,Yoga,Floor / Seated,Upward Plank (Purvottanasana),new,upward-plank-purvottanasana,yoga,time,held: a time each set,02175,2.3,,,
@@ -1935,8 +1935,8 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 1934,Yoga,Sequences & Pranayama,Vinyasa Flow,new,vinyasa-flow,yoga,time_only,one time,02185,2.7,,,
 1935,Yoga,Sequences & Pranayama,Ashtanga Primary Series,new,ashtanga-primary-series,yoga,time_only,one time,02175,2.3,,,
 1936,Yoga,Sequences & Pranayama,Yin Yoga Holds,new,yin-yoga-holds,yoga,time_only,one time,02175,2.3,,,
-1937,Yoga,Sequences & Pranayama,Kapalbhati,new,kapalbhati,yoga,time,held: a time each set,02170,2.0,,,
-1938,Yoga,Sequences & Pranayama,Anulom Vilom (Alternate Nostril),new,anulom-vilom-alternate-nostril,yoga,time,held: a time each set,02170,2.0,Nadi shodhana pranayama;pranayama;anulom vilom;alternate nostril breathing,replaces our Nadi shodhana pranayama,
+1937,Yoga,Sequences & Pranayama,Kapalbhati,new,kapalbhati,yoga,time,held: a time each set,02170,2.0,skull shining breath,,
+1938,Yoga,Sequences & Pranayama,Anulom Vilom (Alternate Nostril),new,anulom-vilom-alternate-nostril,yoga,time,held: a time each set,02170,2.0,Nadi shodhana pranayama;pranayama;anulom vilom;alternate nostril breathing;Nadi Shodhana,replaces our Nadi shodhana pranayama,
 1939,Yoga,Sequences & Pranayama,Bhastrika,new,bhastrika,yoga,time,held: a time each set,02170,2.0,,,
 1940,Yoga,Sequences & Pranayama,Bhramari,new,bhramari,yoga,time,held: a time each set,02170,2.0,,,
 1941,Yoga,Sequences & Pranayama,Ujjayi Breath,new,ujjayi-breath,yoga,time,held: a time each set,02170,2.0,,,
@@ -2089,3 +2089,117 @@ row,category,sub_group,name,status,code,group,log_type,why,compendium_code,met,a
 2088,Rehab / Prehab / Corrective,,Copenhagen Adductor (Short Lever),new,copenhagen-adductor-short-lever,yoga,time,a hold or balance: a time each set,,,,,
 2089,Rehab / Prehab / Corrective,,Hip Hinge Drill (Dowel),new,hip-hinge-drill-dowel,yoga,reps,bodyweight: reps each set,,,,,
 2090,Rehab / Prehab / Corrective,,Kegel / Pelvic Floor Contraction,new,kegel-pelvic-floor-contraction,yoga,reps,bodyweight: reps each set,,,,,
+2091,Barbell,Shoulders,Seated Barbell Overhead Press,new,seated-barbell-overhead-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,seated military press,,added (trainer audit 2026-12-07)
+2092,Barbell,Arms,California Press,new,california-press,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,California triceps press,,added (trainer audit 2026-12-07)
+2093,Barbell,Legs,Box Front Squat,new,box-front-squat,barbell,weight_reps,lifted: reps and a weight each set,02052,5.0,front squat to box,,added (trainer audit 2026-12-07)
+2094,Barbell,Back,Rack Pull Shrug,new,rack-pull-shrug,barbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,added (trainer audit 2026-12-07)
+2095,Olympic Weightlifting,Snatch Family,Hip Snatch,new,hip-snatch,barbell,weight_reps,lifted: reps and a weight each set,02050,6.0,snatch from the hip,,added (trainer audit 2026-12-07)
+2096,Dumbbell,Back,Kelso Shrug,new,kelso-shrug,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,chest-supported shrug,,added (trainer audit 2026-12-07)
+2097,Dumbbell,Chest,Dumbbell Pullover to Press,new,dumbbell-pullover-to-press,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,,,added (trainer audit 2026-12-07)
+2098,Dumbbell,Shoulders,Chest-Supported Rear Delt Row,new,chest-supported-rear-delt-row,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,rear delt row,,added (trainer audit 2026-12-07)
+2099,Dumbbell,Shoulders,Incline Prone Y-Raise,new,incline-prone-y-raise,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,incline Y raise;prone Y raise,,added (trainer audit 2026-12-07)
+2100,Dumbbell,Forearms,Eccentric Wrist Extension,new,eccentric-wrist-extension,dumbbell,weight_reps,lifted: reps and a weight each set,02054,3.5,eccentric wrist curl;tennis elbow wrist extension,,added (trainer audit 2026-12-07)
+2101,Cable,Back,Lat Prayer,new,lat-prayer,cable,weight_reps,lifted: reps and a weight each set,02054,3.5,cable lat prayer;kneeling straight-arm pulldown,,added (trainer audit 2026-12-07)
+2102,Machine,Legs,Hack Squat Calf Raise,new,hack-squat-calf-raise,machine,weight_reps,lifted: reps and a weight each set,02054,3.5,,,added (trainer audit 2026-12-07)
+2103,Machine,Glutes,Leg Press Hip Thrust,new,leg-press-hip-thrust,machine,weight_reps,lifted: reps and a weight each set,02054,3.5,,,added (trainer audit 2026-12-07)
+2104,Bodyweight / Calisthenics,Push,Weighted Dip,new,weighted-dip,bodyweight,weight_reps,weighted: reps and a weight each set,02022,3.8,weighted parallel bar dip,,added (trainer audit 2026-12-07)
+2105,Bodyweight / Calisthenics,Push,Pec Minor Dip,new,pec-minor-dip,bodyweight,reps,bodyweight: reps each set,02022,3.8,scapular dip;shrug dip,,added (trainer audit 2026-12-07)
+2106,Bodyweight / Calisthenics,Pull,Rack Chin,new,rack-chin,bodyweight,reps,bodyweight: reps each set,02022,3.8,rack chin-up,,added (trainer audit 2026-12-07)
+2107,Bodyweight / Calisthenics,Skills & Statics,Pike Compression,new,pike-compression,bodyweight,reps,bodyweight: reps each set,02024,2.8,pike lift;seated pike compression,,added (trainer audit 2026-12-07)
+2108,Bodyweight / Calisthenics,Skills & Statics,Cartwheel,new,cartwheel,bodyweight,reps,bodyweight: reps each set,,,,,added (trainer audit 2026-12-07)
+2109,Bodyweight / Calisthenics,Skills & Statics,Round-Off,new,round-off,bodyweight,reps,bodyweight: reps each set,,,,,added (trainer audit 2026-12-07)
+2110,Bodyweight / Calisthenics,Skills & Statics,Back Handspring,new,back-handspring,bodyweight,reps,bodyweight: reps each set,,,back flip-flop;flic-flac,,added (trainer audit 2026-12-07)
+2111,Bodyweight / Calisthenics,Skills & Statics,Handstand Pirouette,new,handstand-pirouette,bodyweight,reps,bodyweight: reps each set,,,pirouette,,added (trainer audit 2026-12-07)
+2112,Core / Abs,Leg Raises,Hanging Oblique Knee Raise,new,hanging-oblique-knee-raise,bodyweight,reps,bodyweight: reps each set,02024,2.8,hanging oblique raise,,added (trainer audit 2026-12-07)
+2113,Core / Abs,Anti-Extension / Plank,Stomach Vacuum,new,stomach-vacuum,bodyweight,time,a hold or balance: a time each set,,,abdominal vacuum;transverse abdominis vacuum,,added (trainer audit 2026-12-07)
+2114,Aerobic / Floor Cardio,,Mountain Climber Jacks,new,mountain-climber-jacks,cardio,time,rounds: a time each,02020,7.5,plank jack climbers,,added (trainer audit 2026-12-07)
+2115,Medicine Ball / Slam Ball / Wall Ball,,Medicine Ball Squat Throw,new,medicine-ball-squat-throw,other,weight_reps,lifted: reps and a weight each set,02054,3.5,squat toss;med ball squat throw,,added (trainer audit 2026-12-07)
+2116,Boxing / Combat / Martial Arts,Strikes & Drills,Bob and Weave,new,bob-and-weave,sport,time,rounds: a time each,,,slip and roll;duck and roll,,added (trainer audit 2026-12-07)
+2117,Resistance Band,Lower,Band Tibialis Raise,new,band-tibialis-raise,band,reps,bodyweight: reps each set,02054,3.5,,,added (trainer audit 2026-12-07)
+2118,Grip / Forearm / Neck,,Fat Grip Hold,new,fat-grip-hold,other,weight_time,a loaded hold: a weight and a time,02054,3.5,thick grip hold,,added (trainer audit 2026-12-07)
+2119,Clubs / Mace / Steel Mace,,Clubbell Mill,new,clubbell-mill,other,weight_reps,lifted: reps and a weight each set,02054,3.5,club mill,,added (trainer audit 2026-12-07)
+2120,Aquatic / Swimming,,Open Water Swimming,new,open-water-swimming,cardio,distance_time,a distance and a time,18300,6.0,lake swimming;sea swimming;ocean swimming,,added (trainer audit 2026-12-07)
+2121,Agility / Speed / SAQ,Cones / Drills,40-Yard Dash,new,40-yard-dash,cardio,time,rounds: a time each,,,40 yard sprint,,added (trainer audit 2026-12-07)
+2122,Pilates,Reformer / Equipment,Cadillac Roll-Down,new,cadillac-roll-down,other,reps,reps each set,02105,2.8,roll-down bar,,added (trainer audit 2026-12-07)
+2123,Mobility / Stretching,Dynamic,Adductor Rock-Back,new,adductor-rock-back,bodyweight,reps,moved through: reps each set,02101,2.3,quadruped adductor rock,,added (trainer audit 2026-12-07)
+2124,Isometrics,,Overcoming Isometric Press,new,overcoming-isometric-press,barbell,time,a hold: a time each set,02056,3.0,isometric bench press;pin press isometric,,added (trainer audit 2026-12-07)
+2125,Rehab / Prehab / Corrective,,Ankle Pumps,new,ankle-pumps,yoga,reps,bodyweight: reps each set,,,ankle pump,,added (trainer audit 2026-12-07)
+2126,Rehab / Prehab / Corrective,,Sciatic Nerve Floss,new,sciatic-nerve-floss,yoga,reps,bodyweight: reps each set,,,sciatic nerve glide;nerve flossing,,added (trainer audit 2026-12-07)
+2127,Yoga,Floor / Seated,Thunderbolt Pose (Vajrasana),new,thunderbolt-pose,yoga,time,held: a time each set,02175,2.3,Vajrasana;diamond pose,,added (trainer audit 2026-12-07)
+2128,Yoga,Floor / Seated,Puppy Pose (Uttana Shishosana),new,puppy-pose,yoga,time,held: a time each set,02175,2.3,Uttana Shishosana;extended puppy pose,,added (trainer audit 2026-12-07)
+2129,Yoga,Sequences & Pranayama,Meditation,new,meditation,yoga,time_only,one time,,,dhyana;mindfulness meditation,,added (trainer audit 2026-12-07)
+2130,Yoga,Sequences & Pranayama,Yoga Nidra,new,yoga-nidra,yoga,time_only,one time,,,yogic sleep,,added (trainer audit 2026-12-07)
+2131,Dance / Group Fitness Classes,,Aerobics,"in our list as Aerobics, gets this place",aerobics,other,time_only,as in our list,02000,7.3,,,placed (trainer audit 2026-12-07)
+2132,Cardio Machines,,Air Bike,"in our list as Air Bike, gets this place",air-bike,cardio,cardio_machine,as in our list,01200,6.8,,,placed (trainer audit 2026-12-07)
+2133,Dance / Group Fitness Classes,,Ballroom Dancing,"in our list as Ballroom Dancing, gets this place",ballroom-dancing,other,time_only,as in our list,03042,6.0,,,placed (trainer audit 2026-12-07)
+2134,Core / Abs,Lower Back / Posterior Chain,Back Extension,"in our list as Back Extension, gets this place",back-extension,bodyweight,reps,as in our list,02030,3.5,,,placed (trainer audit 2026-12-07)
+2135,Resistance Band,Upper,Band Curl,"in our list as Band Curl, gets this place",band-curl,band,reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2136,Resistance Band,Upper,Band Row,"in our list as Band Row, gets this place",band-row,band,reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2137,Resistance Band,Upper,Band Shoulder Press,"in our list as Band Shoulder Press, gets this place",band-shoulder-press,band,reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2138,Battle Rope,,Battle Ropes,"in our list as Battle Ropes, gets this place",battle-ropes,other,time,as in our list,02020,7.5,,,placed (trainer audit 2026-12-07)
+2139,Dance / Group Fitness Classes,,Bhangra,"in our list as Bhangra, gets this place",bhangra,other,time_only,as in our list,03033,5.0,,,placed (trainer audit 2026-12-07)
+2140,Aquatic / Swimming,,Boat Rowing,"in our list as Boat Rowing, gets this place",boat-rowing,cardio,distance_time,as in our list,18070,3.5,,,placed (trainer audit 2026-12-07)
+2141,Bodyweight / Calisthenics,Legs,Bodyweight Calf Raise,"in our list as Bodyweight Calf Raise, gets this place",bodyweight-calf-raise,bodyweight,reps,as in our list,02056,3.0,,,placed (trainer audit 2026-12-07)
+2142,Aerobic / Floor Cardio,,Bodyweight Circuit,"in our list as Bodyweight Circuit, gets this place",bodyweight-circuit,other,time_only,as in our list,02032,6.0,,,placed (trainer audit 2026-12-07)
+2143,Bodyweight / Calisthenics,Legs,Bodyweight Sumo Squat,"in our list as Bodyweight Sumo Squat, gets this place",bodyweight-sumo-squat,bodyweight,reps,as in our list,02056,3.0,,,placed (trainer audit 2026-12-07)
+2144,Dance / Group Fitness Classes,,Bollywood Dance,"in our list as Bollywood Dance, gets this place",bollywood-dance,other,time_only,as in our list,03025,4.5,,,placed (trainer audit 2026-12-07)
+2145,Boxing / Combat / Martial Arts,Strikes & Drills,Boxing,"in our list as Boxing, gets this place",boxing,sport,time_only,as in our list,15100,12.3,,,placed (trainer audit 2026-12-07)
+2146,Boxing / Combat / Martial Arts,Strikes & Drills,Boxing Sparring,"in our list as Boxing Sparring, gets this place",boxing-sparring,sport,time_only,as in our list,15120,7.8,,,placed (trainer audit 2026-12-07)
+2147,Boxing / Combat / Martial Arts,Strikes & Drills,Punching Bag,"in our list as Punching Bag, gets this place",punching-bag,sport,time_only,as in our list,15110,5.8,,,placed (trainer audit 2026-12-07)
+2148,Boxing / Combat / Martial Arts,Strikes & Drills,Kickboxing,"in our list as Kickboxing, gets this place",kickboxing,sport,time_only,as in our list,15457,7.3,,,placed (trainer audit 2026-12-07)
+2149,Boxing / Combat / Martial Arts,Strikes & Drills,Martial Arts,"in our list as Martial Arts, gets this place",martial-arts,sport,time_only,as in our list,15430,10.3,,,placed (trainer audit 2026-12-07)
+2150,Boxing / Combat / Martial Arts,Strikes & Drills,Muay Thai,"in our list as Muay Thai, gets this place",muay-thai,sport,time_only,as in our list,15430,10.3,,,placed (trainer audit 2026-12-07)
+2151,Boxing / Combat / Martial Arts,Strikes & Drills,Karate,"in our list as Karate, gets this place",karate,sport,time_only,as in our list,15430,10.3,,,placed (trainer audit 2026-12-07)
+2152,Boxing / Combat / Martial Arts,Strikes & Drills,Taekwondo,"in our list as Taekwondo, gets this place",taekwondo,sport,time_only,as in our list,15430,10.3,,,placed (trainer audit 2026-12-07)
+2153,Running / Walking / Outdoor Cardio,,Brisk Walking,"in our list as Brisk Walking, gets this place",brisk-walking,cardio,distance_time,as in our list,17200,4.8,,,placed (trainer audit 2026-12-07)
+2154,Running / Walking / Outdoor Cardio,,Jogging,"in our list as Jogging, gets this place",jogging,cardio,distance_time,as in our list,12020,7.5,,,placed (trainer audit 2026-12-07)
+2155,Running / Walking / Outdoor Cardio,,Running,"in our list as Running, gets this place",running,cardio,distance_time,as in our list,12145,10.5,,,placed (trainer audit 2026-12-07)
+2156,Running / Walking / Outdoor Cardio,,Trekking,"in our list as Trekking, gets this place",trekking,cardio,distance_time,as in our list,17012,7.8,,,placed (trainer audit 2026-12-07)
+2157,Running / Walking / Outdoor Cardio,,Inline Skating,"in our list as Inline Skating, gets this place",inline-skating,cardio,distance_time,as in our list,15591,7.5,,,placed (trainer audit 2026-12-07)
+2158,Running / Walking / Outdoor Cardio,,Roller Skating,"in our list as Roller Skating, gets this place",roller-skating,cardio,distance_time,as in our list,15590,7.0,,,placed (trainer audit 2026-12-07)
+2159,Running / Walking / Outdoor Cardio,,Cycling,"in our list as Cycling, gets this place",cycling,cardio,distance_time,as in our list,01014,7.0,,,placed (trainer audit 2026-12-07)
+2160,Running / Walking / Outdoor Cardio,,Stair Climbing,"in our list as Stair Climbing, gets this place",stair-climbing,cardio,time_only,as in our list,17131,6.8,,,placed (trainer audit 2026-12-07)
+2161,Dumbbell,Legs,Bulgarian Split Squat,"in our list as Bulgarian Split Squat, gets this place",bulgarian-split-squat,dumbbell,weight_reps,as in our list,02052,5.0,,,placed (trainer audit 2026-12-07)
+2162,Aquatic / Swimming,,Butterfly Stroke,"in our list as Butterfly Stroke, gets this place",butterfly-stroke,cardio,distance_time,as in our list,18270,13.8,,,placed (trainer audit 2026-12-07)
+2163,Aquatic / Swimming,,Swimming,"in our list as Swimming, gets this place",swimming,cardio,distance_time,as in our list,18310,6.0,,,placed (trainer audit 2026-12-07)
+2164,Cable,Core,Cable Woodchopper,"in our list as Cable Woodchopper, gets this place",cable-woodchopper,cable,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2165,Machine,Chest,Chest Press Machine,"in our list as Chest Press Machine, gets this place",chest-press-machine,machine,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2166,Dance / Group Fitness Classes,,Contemporary Dance,"in our list as Contemporary Dance, gets this place",contemporary-dance,other,time_only,as in our list,03070,3.8,,,placed (trainer audit 2026-12-07)
+2167,Dumbbell,Legs,Dumbbell Lunge,"in our list as Dumbbell Lunge, gets this place",dumbbell-lunge,dumbbell,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2168,Dumbbell,Legs,Dumbbell Squat,"in our list as Dumbbell Squat, gets this place",dumbbell-squat,dumbbell,weight_reps,as in our list,02052,5.0,,,placed (trainer audit 2026-12-07)
+2169,Cardio Machines,,Exercise Bike,"in our list as Exercise Bike, gets this place",exercise-bike,cardio,cardio_machine,as in our list,01200,6.8,,,placed (trainer audit 2026-12-07)
+2170,Cable,Shoulders,Face Pull,"in our list as Face Pull, gets this place",face-pull,cable,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2171,CrossFit / Functional Fitness,Benchmark WOD Formats,Functional Fitness Workout,"in our list as Functional Fitness Workout, gets this place",functional-fitness-workout,other,time_only,as in our list,02040,7.5,,,placed (trainer audit 2026-12-07)
+2172,Dance / Group Fitness Classes,,Garba,"in our list as Garba, gets this place",garba,other,time_only,as in our list,03033,5.0,,,placed (trainer audit 2026-12-07)
+2173,Barbell,Legs,Good Morning,"in our list as Good Morning, gets this place",good-morning,barbell,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2174,Yoga,Sequences & Pranayama,Hatha Yoga,"in our list as Hatha Yoga, gets this place",hatha-yoga,yoga,time_only,as in our list,02150,2.3,,,placed (trainer audit 2026-12-07)
+2175,Yoga,Sequences & Pranayama,Hot Yoga,"in our list as Hot Yoga, gets this place",hot-yoga,yoga,time_only,as in our list,02155,3.0,,,placed (trainer audit 2026-12-07)
+2176,Yoga,Sequences & Pranayama,Power Yoga,"in our list as Power Yoga, gets this place",power-yoga,yoga,time_only,as in our list,02160,4.0,,,placed (trainer audit 2026-12-07)
+2177,Yoga,Sequences & Pranayama,Vinyasa Yoga,"in our list as Vinyasa Yoga, gets this place",vinyasa-yoga,yoga,time_only,as in our list,02185,2.7,,,placed (trainer audit 2026-12-07)
+2178,Yoga,Sequences & Pranayama,Yoga,"in our list as Yoga, gets this place",yoga,yoga,time_only,as in our list,02175,2.3,,,placed (trainer audit 2026-12-07)
+2179,Dance / Group Fitness Classes,,HIIT,"in our list as HIIT, gets this place",hiit,other,time_only,as in our list,02214,11.0,,,placed (trainer audit 2026-12-07)
+2180,Bodyweight / Calisthenics,Legs,Hindu Squat,"in our list as Hindu Squat, gets this place",hindu-squat,bodyweight,reps,as in our list,02056,3.0,,,placed (trainer audit 2026-12-07)
+2181,Dance / Group Fitness Classes,,Hooping,"in our list as Hooping, gets this place",hooping,other,time_only,as in our list,02230,5.8,,,placed (trainer audit 2026-12-07)
+2182,Dance / Group Fitness Classes,,Indian Classical Dance,"in our list as Indian Classical Dance, gets this place",indian-classical-dance,other,time_only,as in our list,03025,4.5,,,placed (trainer audit 2026-12-07)
+2183,Kettlebell,Grinds,Kettlebell Front Squat,"in our list as Kettlebell Front Squat, gets this place",kettlebell-front-squat,kettlebell,weight_reps,as in our list,02052,5.0,,,placed (trainer audit 2026-12-07)
+2184,Kettlebell,Grinds,Kettlebell Press,"in our list as Kettlebell Press, gets this place",kettlebell-press,kettlebell,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2185,Kettlebell,Ballistic,Kettlebell Swing,"in our list as Kettlebell Swing, gets this place",kettlebell-swing,kettlebell,weight_reps,as in our list,02058,9.8,,,placed (trainer audit 2026-12-07)
+2186,Cable,Chest,Low-to-High Cable Fly,"in our list as Low-to-High Cable Fly, gets this place",low-to-high-cable-fly,cable,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2187,Pilates,Mat,Mat Pilates,"in our list as Mat Pilates, gets this place",mat-pilates,yoga,time_only,as in our list,02103,1.8,,,placed (trainer audit 2026-12-07)
+2188,Pilates,Mat,Pilates,"in our list as Pilates, gets this place",pilates,yoga,time_only,as in our list,02105,2.8,,,placed (trainer audit 2026-12-07)
+2189,Dumbbell,Full Body,Overhead Carry,"in our list as Overhead Carry, gets this place",overhead-carry,dumbbell,weight_time,as in our list,17019,6.5,,,placed (trainer audit 2026-12-07)
+2190,Dance / Group Fitness Classes,,Salsa Dancing,"in our list as Salsa Dancing, gets this place",salsa-dancing,other,time_only,as in our list,03090,4.8,,,placed (trainer audit 2026-12-07)
+2191,Sandbag / Strongman,Sandbag,Sandbag Carry,"in our list as Sandbag Carry, gets this place",sandbag-carry,other,weight_time,as in our list,17019,6.5,,,placed (trainer audit 2026-12-07)
+2192,Machine,Legs,Seated Calf Raise,"in our list as Seated Calf Raise, gets this place",seated-calf-raise,machine,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2193,Cable,Back,Single-Arm Cable Row,"in our list as Single-Arm Cable Row, gets this place",single-arm-cable-row,cable,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2194,Dumbbell,Legs,Single-Leg Romanian Deadlift,"in our list as Single-Leg Romanian Deadlift, gets this place",single-leg-romanian-deadlift,dumbbell,weight_reps,as in our list,02052,5.0,,,placed (trainer audit 2026-12-07)
+2195,Jump Rope,,Skipping,"in our list as Skipping, gets this place",skipping,cardio,time_only,as in our list,02068,11.0,,,placed (trainer audit 2026-12-07)
+2196,Barbell,Arms,Skull Crusher,"in our list as Skull Crusher, gets this place",skull-crusher,barbell,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2197,Dance / Group Fitness Classes,,Spin Class,"in our list as Spin Class, gets this place",spin-class,cardio,cardio_machine,as in our list,01270,9.0,,,placed (trainer audit 2026-12-07)
+2198,Barbell,Legs,Stiff-Leg Deadlift,"in our list as Stiff-Leg Deadlift, gets this place",stiff-leg-deadlift,barbell,weight_reps,as in our list,02052,5.0,,,placed (trainer audit 2026-12-07)
+2199,Mobility / Stretching,Static,Stretching,"in our list as Stretching, gets this place",stretching,yoga,time_only,as in our list,02101,2.3,,,placed (trainer audit 2026-12-07)
+2200,Mobility / Stretching,Dynamic,Tai Chi,"in our list as Tai Chi, gets this place",tai-chi,yoga,time_only,as in our list,15670,3.3,,,placed (trainer audit 2026-12-07)
+2201,Aerobic / Floor Cardio,,Trampoline,"in our list as Trampoline, gets this place",trampoline,other,time_only,as in our list,15700,6.3,,,placed (trainer audit 2026-12-07)
+2202,Cable,Triceps,Triceps Pushdown,"in our list as Triceps Pushdown, gets this place",triceps-pushdown,cable,weight_reps,as in our list,02054,3.5,,,placed (trainer audit 2026-12-07)
+2203,Machine,Legs,V-Squat,"in our list as V-Squat, gets this place",v-squat,machine,weight_reps,as in our list,02052,5.0,,,placed (trainer audit 2026-12-07)
+2204,Isometrics,,Weighted Wall Sit,"in our list as Weighted Wall Sit, gets this place",weighted-wall-sit,other,weight_time,as in our list,02056,3.0,,,placed (trainer audit 2026-12-07)
