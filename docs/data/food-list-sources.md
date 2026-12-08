@@ -680,6 +680,44 @@ loads them. Running it again on the same file changes nothing more.
   rejected) and for the dishes FitSphere has: they keep their values. Its Search Text, and its
   "Search index (preview)" sheet.
 
+## Essential unbranded foods (D-128)
+
+362 everyday unbranded Indian foods (fruits, vegetables, greens, cereals and millets, pulses, nuts and seeds,
+dairy, eggs, chicken, mutton, fish, oils, sugars, spices, plain drinks), each with its Hindi and regional names
+and a common unit, made by Claude on 2026-12-04 from this repository's own `data/foods/ifct2017-foods.csv` and
+`data/foods/usda-fndds-foods.csv`, and approved by the owner on 2026-12-08 (D-128). 358 are used (IFCT's chicken,
+not USDA's). Every value says where it came from.
+
+- **Other names for IFCT's foods**, `docs/data/essential-food-names-sheet.csv` (the format of D-94's other-names
+  sheet: `source`, `code`, `name`, `aliases`; IFCT foods only): 247 of the foods are exactly one IFCT food, so
+  their everyday name ("Okra", "Gram flour") and other names ("Bhindi", "Besan") are added to that food's other
+  names, after D-94's, never shown; 232 IFCT foods are named. Kept apart from D-94's sheet, which
+  `consolidated:convert` writes again. `foods:import` refuses the sheet if a row names an IFCT food by another
+  name, and counts a row whose food is not listed.
+- **New home-style foods**, `docs/data/home-foods-sheet.csv` (D-59's sheet, approved, `read_on` 2026-12-08), 94 rows,
+  each note starting with its source:
+  - `IFCT 2017:` the average of the IFCT foods named (varieties: four bananas, seven mangoes), or one IFCT food
+    whose published energy IFCT's file flags (chicken leg, freshwater crab): energy recalculated from its protein,
+    carbs, fat and fibre (4, 4, 9, 2).
+  - `USDA FNDDS:` the FNDDS food named, by its code (46 foods IFCT lacks; an exception to D-47 for these alone).
+    USDA's carbohydrate is by difference, so its fibre is taken out to match IFCT's available carbohydrate.
+  - `Calculated:` the standard named: FSSAI's fat and solids-not-fat for full cream, toned, double toned and
+    skimmed milk (protein and lactose from the usual make-up of milk solids), curd from toned milk as the milk,
+    chaas as one part curd to two of water, fresh cream at 25% fat, sugar at 4 kcal a gram.
+  - `Reference (not in repo files):` 14 values typed from USDA SR Legacy or NIN's "Nutritive Value of Indian Foods"
+    (tofu, firm tofu, sabudana, makhana, soya chunks, sattu, cornflour, rice flour, kabuli chana, foxtail and
+    barnyard millet, dill, olive oil, salt): flagged `llm`, to be checked against the printed source.
+  Values from IFCT, USDA or a calculation carry no flag. Units are typical household weights of the edible part
+  ("1 medium banana, 100 g"), not weighed.
+- **Estimates replaced**: 17 of D-94's generic rows take these values in place, code and name kept (D-94's and
+  D-102's sheets name them), the everyday name a search word; D-94's raw chicken breast estimate is `proposed`
+  again (IFCT's chicken is used); 8 estimated dishes of the same name are `held`, their issue naming the row that
+  replaces them. The sheets of D-94 and D-102 therefore name 9 foods no longer listed, which `foods:import`
+  counts and skips.
+- **Known caveats**: IFCT's skinless chicken is about three times fattier than USDA's, and IFCT's paneer leaner
+  than much market full-fat paneer: IFCT's are used (the owner). IFCT's published energy for high-fibre spices
+  counts little energy from fibre; it is kept as printed.
+
 ## Units of the owner's food database (D-102)
 
 `Indian_Food_Database_CONSOLIDATED (1).xlsx` (13 November 2026, kept outside the repository, in

@@ -27,14 +27,15 @@ function refused(...rows: string[]): string {
 }
 
 describe('D-62 the committed estimated-dishes sheet', () => {
-  it('passes every check: 7,043 dishes approved, 298 held back with their problem', () => {
+  it('passes every check: 7,035 dishes approved, 306 held back with their problem', () => {
     // D-62's 5,025; D-94's 1,634 held rows the owner's consolidated file rates C with values that fit, and
     // 189 dishes FitSphere lacked; D-102's 195 rows of another base food ("Idli (Urad Dal)"). Held: D-62's
-    // 1,778 less those, 6 dishes the file only rates D, and D-102's 148 rows of another base food it rates D.
+    // 1,778 less those, 6 dishes the file only rates D, and D-102's 148 rows of another base food it rates D;
+    // D-128's 8 replaced by an essential food of the same name (three milks, hung curd, fresh cream...).
     const { foods, portions, held } = readDishEstimatesSheet(COMMITTED);
-    expect(foods).toHaveLength(7_043);
-    expect(portions).toHaveLength(7_043);
-    expect(held).toBe(298);
+    expect(foods).toHaveLength(7_035);
+    expect(portions).toHaveLength(7_035);
+    expect(held).toBe(306);
     expect(foods.every((food) => food.flag === 'llm' && food.estimated && food.code.startsWith('est-'))).toBe(true);
   });
 

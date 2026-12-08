@@ -3,7 +3,7 @@ import type { PackagedFood } from '@fitsphere/shared';
 import { describe, expect, it } from 'vitest';
 import { toCsv } from './csv.ts';
 import { FOOD_ALIASES_HEADER, readFoodAliases, withAliases, withPackagedAliases } from './foodAliases.ts';
-import { FoodListError, type ImportedFood } from './ifct.ts';
+import { FoodListError, readIfctCsv, type ImportedFood } from './ifct.ts';
 
 // D-94: the other names of docs/data/food-aliases-sheet.csv, from the owner's consolidated food
 // database, added to the foods' own by foods:import. Synthetic foods and made-up values, not real ones.
@@ -114,5 +114,21 @@ describe('D-94 the committed other-names sheet', () => {
     const bySource: Record<string, number> = {};
     for (const row of rows) bySource[row.source] = (bySource[row.source] ?? 0) + 1;
     expect(bySource).toEqual({ ifct2017: 483, indb: 494, home: 52, dish_estimate: 3_043, packaged: 3_337 });
+  });
+});
+
+describe('D-128 the committed essential-foods names sheet', () => {
+  it('passes every check, naming IFCT foods only, each listed (not hidden) under the name it gives', () => {
+    const rows = readFoodAliases(readFileSync(new URL('../../../../docs/data/essential-food-names-sheet.csv', import.meta.url), 'utf8'));
+    expect(rows).toHaveLength(232);
+    expect(rows.every((row) => row.source === 'ifct2017')).toBe(true);
+    const ifct = readIfctCsv(readFileSync(new URL('../../../../data/foods/ifct2017-foods.csv', import.meta.url), 'utf8'));
+    const named = withAliases(ifct, 'ifct2017', rows);
+    expect(named).toMatchObject({ named: 231, added: 427, missing: 0 });
+    const codes = new Set(rows.map((row) => row.code));
+    expect(ifct.filter((food) => codes.has(food.code) && food.hidden)).toEqual([]);
+    // "bhindi" and "okra" find IFCT's Ladies finger; "besan" its Bengal gram dal.
+    expect(named.foods.find((food) => food.code === 'D056')?.aliases).toEqual(expect.arrayContaining(['Okra', 'Bhindi']));
+    expect(named.foods.find((food) => food.code === 'B001')?.aliases).toEqual(expect.arrayContaining(['Chana dal', 'Besan']));
   });
 });
