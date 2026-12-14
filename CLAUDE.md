@@ -25,6 +25,16 @@ new. A new table read by a list needs its trigger (the integration test checks).
 new build. **On `fitsphere-dev`: migration 0038 before the updated API, then the Cloud Run deploy; only
 when the owner says so.**
 
+**Essential unbranded foods: everyday names for IFCT's foods, and the staples IFCT lacks — built on branch
+`data/essential-foods` (D-128, 2026-12-08).** 358 foods of the owner's Sheet "Indian essential foods: nutrition values
+(unbranded)" (IFCT 2017 first, USDA FNDDS for 46 foods IFCT lacks as an exception to D-47, FSSAI-standard milks; 14
+typed reference values flagged `llm`): 247 that are one IFCT food add their everyday and Indian names to it
+(`docs/data/essential-food-names-sheet.csv`, read by `foods:import` after D-94's); 94 join
+`docs/data/home-foods-sheet.csv`; 17 D-94 generic estimates take the new values in place (code and name kept), D-94's
+raw chicken breast estimate and 8 estimated dishes of the same name are held back. IFCT's chicken and paneer are used.
+Do not rerun `consolidated:convert` over these rows without the owner's word. No migration, no phone change, no new
+build. **On `fitsphere-dev`: `foods:import` after merging; only when the owner says so.**
+
 **Brand labels read from real labels in place of the AI tool's estimates — built on branch
 `data/brand-label-sources` (D-127, 2026-11-20 to 2026-11-24), in its own folder `D:\fitsphere-brand-sources`
 (removed once merged).** D-53's 408 `llm` rows of `docs/data/brand-labels-sheet.csv` were read again: 286 now

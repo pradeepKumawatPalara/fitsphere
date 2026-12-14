@@ -1,0 +1,233 @@
+source,code,name,aliases
+ifct2017,A003,Bajra,Pearl millet
+ifct2017,A004,Barley,Jau
+ifct2017,A005,Jowar,Sorghum
+ifct2017,A006,"Maize, dry",Maize flour; Makki ka atta
+ifct2017,A007,"Maize, tender, local",Corn on the cob desi; Bhutta
+ifct2017,A008,"Maize, tender, sweet",Sweet corn; Makka meetha; American corn
+ifct2017,A010,Ragi,Finger millet; nachni; mandua
+ifct2017,A011,Rice flakes,Flattened rice; Poha; chivda
+ifct2017,A012,Rice puffed,Puffed rice; Murmura; kurmura
+ifct2017,A013,"Rice, raw, brown",Rice brown raw; Brown chawal
+ifct2017,A014,"Rice, parboiled, milled",Rice parboiled raw; Ukda; sela chawal
+ifct2017,A015,"Rice, raw, milled",Rice white raw; Chawal; basmati; sona masoori
+ifct2017,A016,Samai,Little millet; Kutki
+ifct2017,A017,Varagu,Kodo millet; Kodo
+ifct2017,A018,"Wheat flour, refined",Refined flour; Maida
+ifct2017,A019,"Wheat flour, atta",Wheat flour; Atta; gehun ka atta
+ifct2017,A020,"Wheat, whole",Wheat whole grain; Gehun
+ifct2017,A021,"Wheat, bulgur",Broken wheat; Dalia; bulgur
+ifct2017,A022,"Wheat, semolina",Semolina; Suji; rava
+ifct2017,A024,"Wheat, vermicelli, roasted",Vermicelli roasted; Seviyan
+ifct2017,B001,"Bengal gram, dal",Split chickpeas; Chana dal; Gram flour; Besan
+ifct2017,B002,"Bengal gram, whole",Black chickpeas; Kala chana; desi chana
+ifct2017,B003,"Black gram, dal",Black gram split; Urad dal dhuli
+ifct2017,B004,"Black gram, whole",Black gram whole; Sabut urad; kali dal
+ifct2017,B010,"Green gram, dal",Green gram split; Moong dal dhuli
+ifct2017,B011,"Green gram, whole",Green gram whole; Sabut moong
+ifct2017,B012,"Horse gram, whole",Horse gram; Kulthi; kulith
+ifct2017,B013,Lentil dal,Red lentil split; Masoor dal malka
+ifct2017,B016,Moth bean,Moth beans; Matki; moth
+ifct2017,B017,"Peas, dry",Dried peas; Sookhe matar; safed; hare vatana
+ifct2017,B018,"Rajmah, black",Kidney beans black; Rajma kala
+ifct2017,B019,"Rajmah, brown",Kidney beans speckled; Rajma chitra
+ifct2017,B020,"Rajmah, red",Kidney beans red; Rajma lal
+ifct2017,B021,"Red gram, dal",Pigeon pea split; Arhar dal; toor dal
+ifct2017,B022,"Red gram, whole",Pigeon pea whole; Sabut arhar
+ifct2017,B023,Ricebean,Rice bean; Naurangi; sutri
+ifct2017,C002,"Amaranth leaves, green",Amaranth leaves green; Chaulai; cholai
+ifct2017,C003,"Amaranth leaves, red mix",Amaranth leaves red; Lal saag; lal chaulai
+ifct2017,C007,Basella leaves,Malabar spinach; Poi saag; basella
+ifct2017,C008,Bathua leaves,Bathua; Chenopodium; bathua saag
+ifct2017,C009,Beet greens,Chukandar ke patte
+ifct2017,C011,"Betel leaves, small",Betel leaf; Paan
+ifct2017,C013,"Cabbage, Chinese",Chinese cabbage; Napa cabbage
+ifct2017,C015,"Cabbage, green",Cabbage; Patta gobhi; bandh gobhi
+ifct2017,C016,"Cabbage, violet",Cabbage red; Lal patta gobhi
+ifct2017,C017,Cauliflower leaves,Gobhi ke patte
+ifct2017,C018,"Colocasia leaves, green",Colocasia leaves; Arbi ke patte; patra
+ifct2017,C019,Drumstick leaves,Moringa; sahjan ke patte
+ifct2017,C020,Fenugreek leaves,Methi
+ifct2017,C021,Garden cress,Halim; chandrashoor leaves
+ifct2017,C025,Lettuce,Salad patta
+ifct2017,C026,Mustard leaves,Mustard greens; Sarson ka saag
+ifct2017,C027,Pak Choi leaves,Pak choi; Bok choy
+ifct2017,C030,"Pumpkin leaves, tender",Pumpkin leaves; Kaddu ke patte
+ifct2017,C031,Radish leaves,Mooli ke patte
+ifct2017,C033,Spinach,Palak
+ifct2017,D001,Ash gourd,Petha; safed kaddu
+ifct2017,D002,"Bamboo shoot, tender",Bamboo shoot; Baans
+ifct2017,D031,Brinjal - all varieties,Brinjal; Baingan
+ifct2017,D032,Broad beans,Bakla
+ifct2017,D033,"Capsicum, green",Capsicum green; Shimla mirch
+ifct2017,D034,"Capsicum, red",Capsicum red; Lal shimla mirch
+ifct2017,D035,"Capsicum, yellow",Capsicum yellow; Peeli shimla mirch
+ifct2017,D036,Cauliflower,Phool gobhi
+ifct2017,D037,Celery stalk,Celery
+ifct2017,D038,Cho-cho-marrow,Chayote; Chow chow; iskus
+ifct2017,D039,Cluster beans,Gawar phali
+ifct2017,D042,"Corn, Baby",Baby corn
+ifct2017,D046,Drumstick,Sahjan ki phali; moringa pods
+ifct2017,D051,"Jack fruit, raw",Raw jackfruit; Kathal kaccha
+ifct2017,D052,"Jack fruit, seed, mature",Jackfruit seeds; Kathal ke beej
+ifct2017,D053,Knol - Khol,Kohlrabi; Ganth gobhi; knol-khol
+ifct2017,D056,Ladies finger,Okra; Bhindi
+ifct2017,D057,"Mango, green, raw",Raw mango; Kairi; kaccha aam
+ifct2017,D058,"Onion, stalk",Spring onion; Hara pyaz
+ifct2017,D059,"Papaya, raw",Raw papaya; Kaccha papita
+ifct2017,D060,Parwar,Pointed gourd; Parwal
+ifct2017,D061,"Peas, fresh",Green peas fresh; Hara matar
+ifct2017,D062,"Plantain, flower",Banana flower; Kele ka phool
+ifct2017,D063,"Plantain, green",Raw banana; Kaccha kela
+ifct2017,D064,"Plantain, stem",Banana stem; Kele ka tana
+ifct2017,D065,"Pumpkin, green, cylindrical",Pumpkin green; Hara kaddu
+ifct2017,D066,"Pumpkin, orange, round",Pumpkin; Kaddu; sitaphal red
+ifct2017,D067,"Red gram, tender, fresh",Pigeon peas fresh; Hari tuar; lilva
+ifct2017,D068,Ridge gourd,Turai; tori
+ifct2017,D073,"Tinda, tender",Round gourd; Tinda
+ifct2017,D074,"Tomato, green",Tomato green; Hara tamatar
+ifct2017,E002,"Apple, green",Apple green; Hara seb
+ifct2017,E005,"Apricot, dried",Apricot dried; Khubani sookhi
+ifct2017,E007,Avocado fruit,Avocado; Butter fruit
+ifct2017,E008,Bael fruit,Bael; Stone apple
+ifct2017,E010,"Banana, ripe, poovam",Banana small elaichi poovan; Elaichi kela
+ifct2017,E011,"Banana, ripe, red",Banana red; Lal kela
+ifct2017,E013,Black berry,Blackberry; Shahtoot-type berry
+ifct2017,E014,"Cherries, red",Cherries; Cherry
+ifct2017,E016,Custard apple,Sitaphal; sharifa
+ifct2017,E020,Fig,Fig fresh; Anjeer taaza
+ifct2017,E021,Goosberry,Amla; Indian gooseberry
+ifct2017,E030,"Jack fruit, ripe",Jackfruit ripe; Kathal pakka
+ifct2017,E031,"Jambu fruit, ripe",Jamun; Java plum
+ifct2017,E032,Karonda fruit,Karonda
+ifct2017,E034,"Lime, sweet, pulp",Sweet lime; Mosambi
+ifct2017,E035,Litchi,Lychee
+ifct2017,E044,Manila tamarind,Jungle jalebi; ganga imli
+ifct2017,E047,"Orange, pulp",Orange; Santra; kinnow
+ifct2017,E048,"Palm fruit, tender",Ice apple; Tadgola; nungu
+ifct2017,E049,"Papaya, ripe",Papaya ripe; Papita
+ifct2017,E050,Peach,Aadu
+ifct2017,E051,Pear,Nashpati
+ifct2017,E052,Phalsa,Falsa
+ifct2017,E053,Pineapple,Ananas
+ifct2017,E054,Plum,Aloo bukhara
+ifct2017,E055,"Pomegranate, maroon seeds",Pomegranate; Anar
+ifct2017,E056,Pummelo,Pomelo; Chakotra
+ifct2017,E060,Sapota,Chikoo; sapodilla
+ifct2017,E061,Soursop,Hanuman phal
+ifct2017,E062,Star fruit,Kamrakh
+ifct2017,E064,"Tamarind, pulp",Tamarind pulp; Imli
+ifct2017,E067,Wood Apple,Kaith; kavitha
+ifct2017,E068,Zizyphus,Ber; Jujube; Indian plum
+ifct2017,F001,Beet root,Beetroot; Chukandar
+ifct2017,F002,"Carrot, orange",Carrot; Gajar orange
+ifct2017,F003,"Carrot, red",Carrot red desi; Lal gajar
+ifct2017,F004,Colocasia,Arbi; arvi
+ifct2017,F005,Lotus root,Lotus stem; Kamal kakdi; nadru
+ifct2017,F015,Tapioca,Cassava; kappa
+ifct2017,F016,Water Chestnut,Singhara
+ifct2017,F017,"Yam, elephant",Elephant foot yam; Suran; jimikand
+ifct2017,F018,"Yam, ordinary",Yam; Ratalu; kand
+ifct2017,G008,"Chillies, green - all varieties",Green chilli; Hari mirch
+ifct2017,G009,Coriander leaves,Hara dhaniya
+ifct2017,G010,Curry leaves,Kadi patta
+ifct2017,G014,"Ginger, fresh",Ginger; Adrak
+ifct2017,G016,Mint leaves,Pudina
+ifct2017,G017,"Onion, big",Onion; Pyaz
+ifct2017,G018,"Onion, small",Shallots small onion; Sambar pyaz
+ifct2017,G019,Asafoetida,Hing
+ifct2017,G020,"Cardamom, green",Green cardamom; Choti elaichi
+ifct2017,G021,"Cardamom, black",Black cardamom; Badi elaichi
+ifct2017,G022,"Chillies, red",Red chilli powder; Lal mirch
+ifct2017,G023,Cloves,Laung
+ifct2017,G024,Coriander seeds,Coriander seeds powder; Dhaniya
+ifct2017,G025,Cumin seeds,Jeera
+ifct2017,G026,Fenugreek seeds,Methi dana
+ifct2017,G027,Mace,Javitri
+ifct2017,G028,Nutmeg,Jaiphal
+ifct2017,G029,Omum,Carom seeds; Ajwain
+ifct2017,G030,Pippali,Long pepper
+ifct2017,G031,"Pepper, black",Black pepper; Kali mirch
+ifct2017,G032,Poppy seeds,Khus khus
+ifct2017,G033,Turmeric powder,Haldi
+ifct2017,H001,Almond,Almonds; Badam
+ifct2017,H005,Cashew nut,Cashews; Kaju
+ifct2017,H006,"Coconut, kernal, dry",Coconut dry; Khopra; sookha nariyal
+ifct2017,H007,"Coconut, kernel, fresh",Coconut fresh; Nariyal gila
+ifct2017,H008,"Garden cress, seeds",Garden cress seeds; Halim; aliv
+ifct2017,H009,"Gingelly seeds, black",Sesame seeds black; Til kala
+ifct2017,H011,"Gingelly seeds, white",Sesame seeds white; Til safed
+ifct2017,H012,Ground nut,Peanuts; Moongphali; singdana
+ifct2017,H013,Mustard seeds,Rai; sarson
+ifct2017,H014,Linseeds,Flaxseeds; Alsi
+ifct2017,H017,Pine seed,Pine nuts; Chilgoza
+ifct2017,H018,Pistachio nuts,Pistachios; Pista
+ifct2017,H020,Sunflower seeds,Surajmukhi ke beej
+ifct2017,H021,Walnut,Walnuts; Akhrot
+ifct2017,I001,"Jaggery, cane",Jaggery; Gud
+ifct2017,I002,"Sugarcane, juice",Sugarcane juice; Ganne ka ras
+ifct2017,J001,"Button mushroom, fresh",Mushroom button; Khumb
+ifct2017,J004,"Oyster mushroom, dried",Mushroom oyster dried; Dhingri sookhi
+ifct2017,K002,Coconut Water,Tender coconut water; Nariyal pani
+ifct2017,L001,"Milk, whole, Buffalo",Milk buffalo; Bhains ka doodh
+ifct2017,L002,"Milk, whole, Cow",Milk cow; Gaay ka doodh
+ifct2017,L003,Paneer,Cottage cheese
+ifct2017,L004,Khoa,Mawa
+ifct2017,M001,"Egg, poultry, whole, raw",Egg whole raw; Anda
+ifct2017,M002,"Egg, poultry, white, raw",Egg white; Ande ki safedi
+ifct2017,M003,"Egg, poultry, yolk, raw",Egg yolk; Ande ki zardi
+ifct2017,M004,"Egg, poultry, whole, boiled",Egg whole boiled; Ubla anda
+ifct2017,M007,"Egg, poultry, omlet",Omelette plain; Anda omelette
+ifct2017,M009,"Egg, country hen, whole, boiled",Egg country hen boiled; Desi anda
+ifct2017,M011,"Egg, duck, whole, boiled",Duck egg boiled; Batakh ka anda
+ifct2017,M015,"Egg, quial, whole, boiled",Quail egg boiled; Bater ka anda
+ifct2017,N002,"Chicken, poultry, thigh, skinless",Chicken thigh skinless raw; Murgh thigh
+ifct2017,N003,"Chicken, poultry, breast, skinless",Chicken breast skinless raw; Murgh breast
+ifct2017,N004,"Chicken, poultry, wing, skinless",Chicken wing skinless raw; Murgh wing
+ifct2017,N005,"Poultry, chicken, liver",Chicken liver; Kaleji murgh
+ifct2017,N006,"Poultry, chicken, gizzard",Chicken gizzard; Pota
+ifct2017,N011,"Duck, meat, with skin",Duck; Batakh
+ifct2017,N012,"Emu, meat, skinless",Emu
+ifct2017,N015,"Quail, meat, skinless",Quail; Bater
+ifct2017,O001,"Goat, shoulder, meat",Goat shoulder; Dasti; Mutton mince; Keema
+ifct2017,O002,"Goat, chops",Goat chops; Chaamp
+ifct2017,O003,"Goat, legs",Goat leg; Raan
+ifct2017,O004,"Goat, brain",Goat brain; Bheja
+ifct2017,O007,"Goat, heart",Goat heart; Dil
+ifct2017,O008,"Goat, liver",Goat liver; Kaleji
+ifct2017,O009,"Goat, tripe",Goat tripe; Boti; ojhri
+ifct2017,O011,"Goat, kidneys",Goat kidney; Gurda
+ifct2017,O050,"Pork, ham",Pork ham
+ifct2017,P003,Anchovy,Netholi; kati
+ifct2017,P005,Betki,Barramundi; Bhetki
+ifct2017,P007,Bombay duck,Bombil
+ifct2017,P017,Hilsa,Ilish
+ifct2017,P026,Karimeen,Pearl spot
+ifct2017,P034,Mackerel,Bangda; ayala
+ifct2017,P039,Mullet,Boi
+ifct2017,P055,"Pomfret, black",Pomfret black; Halwa
+ifct2017,P057,"Pomfret, white",Pomfret white; Paplet; saranga
+ifct2017,P060,Queen fish,Dodiara
+ifct2017,P065,Red snapper,Rane
+ifct2017,P068,Salmon,Indian salmon; Rawas
+ifct2017,P071,Sardine,Mathi; tarli
+ifct2017,P072,Shark,Mori
+ifct2017,P079,Sole fish,Lepti
+ifct2017,P084,Tuna,Choora
+ifct2017,P087,Vanjaram,Seer fish; Surmai
+ifct2017,Q002,"Crab, sea",Crab sea; Kekda
+ifct2017,Q006,Oyster,Kalwa
+ifct2017,S001,Cat fish,Catfish freshwater; Singhara; magur
+ifct2017,S002,Catla,Katla
+ifct2017,S005,Pangas,Basa pangas; Pangasius
+ifct2017,S008,"Prawns, big",Prawns large; Jhinga
+ifct2017,S009,"Prawns, small",Prawns small; Kolambi
+ifct2017,T001,Coconut oil,Nariyal tel
+ifct2017,T003,Cotton seed oil,Cottonseed oil; Binola tel
+ifct2017,T004,Gingelly oil,Sesame oil; Til ka tel; gingelly
+ifct2017,T005,Groundnut oil,Moongphali tel
+ifct2017,T006,Mustard oil,Sarson ka tel
+ifct2017,T011,Soyabean oil,Soybean oil
+ifct2017,T012,Sunflower oil,Refined oil
+ifct2017,T013,Ghee,Desi ghee
+ifct2017,T014,Vanaspati,hydrogenated fat
