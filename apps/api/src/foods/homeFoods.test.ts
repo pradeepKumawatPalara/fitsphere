@@ -26,11 +26,13 @@ function refused(...rows: string[]): string {
 }
 
 describe('D-59 the committed home-foods sheet', () => {
-  it('passes every check: the owner approved 31 bread, 30 roti and 31 naan, kulcha and paratha foods on 2026-11-06, and 53 generic foods on 2026-11-12, each an AI estimate with its serving', () => {
+  it('passes every check: the owner approved 31 bread, 30 roti and 31 naan, kulcha and paratha foods on 2026-11-06, 53 generic foods on 2026-11-12, and 94 essential foods on 2026-12-08, each with its serving', () => {
     const { foods, portions, proposed } = readHomeFoodsSheet(COMMITTED);
-    expect(foods).toHaveLength(145);
-    expect(proposed).toBe(0);
-    expect(portions).toHaveLength(145);
+    // D-59's 92, D-94's 53 generic foods, D-128's 94 essential foods; D-128 replaced 17 generic estimates in
+    // place (same code) and held back one (raw chicken breast: IFCT's is used).
+    expect(foods).toHaveLength(238);
+    expect(proposed).toBe(1);
+    expect(portions).toHaveLength(238);
     const items = new Map<string, number>();
     for (const food of foods) items.set(food.aliases[0]!, (items.get(food.aliases[0]!) ?? 0) + 1);
     expect(Object.fromEntries(items)).toEqual({
@@ -39,17 +41,48 @@ describe('D-59 the committed home-foods sheet', () => {
       naan: 14,
       kulcha: 6,
       paratha: 11,
-      // D-94: the owner's consolidated food database's generic foods, by its group.
-      dairy: 10,
-      'cooked staple': 10,
-      flour: 12,
+      // D-94: the owner's consolidated food database's generic foods, by its group; D-128's essential foods,
+      // by theirs (a replaced generic food takes its new group).
+      dairy: 24,
+      'cooked staple': 7,
+      flour: 8,
       bakery: 5,
-      'sugar & sweetener': 3,
-      beverage: 4,
-      pantry: 8,
-      'spice & condiment': 1,
+      'sugar & sweetener': 4,
+      beverage: 5,
+      pantry: 7,
+      'spice & condiment': 4,
+      pulse: 10,
+      vegetable: 15,
+      cereal: 15,
+      fruit: 13,
+      'dried fruit': 5,
+      'root vegetable': 2,
+      'leafy green': 3,
+      'nuts & seeds': 4,
+      poultry: 4,
+      meat: 6,
+      'fish & seafood': 4,
+      'oil & fat': 1,
     });
-    expect(foods.every((food) => food.flag === 'llm' && food.code.startsWith('home-'))).toBe(true);
+    expect(foods.every((food) => food.code.startsWith('home-'))).toBe(true);
+    // D-128: values read from IFCT 2017 or USDA, or calculated from a stated standard, carry no flag; the
+    // AI tool's estimates (D-59, D-94) and the essential foods' typed reference values carry `llm`.
+    expect(foods.filter((food) => food.flag === 'llm')).toHaveLength(141);
+    expect(foods.filter((food) => food.flag === undefined)).toHaveLength(97);
+  });
+
+  it('D-128 replaces a generic estimate in place, keeping its code and name, the everyday name a search word', () => {
+    const { foods } = readHomeFoodsSheet(COMMITTED);
+    expect(foods.find((food) => food.code === 'home-greek-yogurt-plain')).toMatchObject({
+      name: 'Greek Yogurt (plain)',
+      kcal: '94',
+      proteinG: '8.8',
+      fatG: '4.4',
+      aliases: ['dairy', 'Hung curd', 'Greek yogurt', 'chakka'],
+    });
+    expect(foods.find((food) => food.code === 'home-chicken-breast-raw-skinless')).toBeUndefined();
+    expect(foods.find((food) => food.code === 'home-banana')).toMatchObject({ name: 'Banana', kcal: '108', aliases: ['fruit', 'Kela'] });
+    expect(foods.find((food) => food.code === 'home-chicken-leg-skinless-raw')).toMatchObject({ kcal: '192' });
   });
 
   it('finds every form by its item, even those whose name does not say it ("bread" finds Butter toast, "naan" Sheermal)', () => {

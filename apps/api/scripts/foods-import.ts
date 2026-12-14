@@ -15,6 +15,7 @@
 // marked among the foods' other names; D-94: the other names of docs/data/food-aliases-sheet.csv added to
 // the foods' and packaged foods' own; D-102: the units of docs/data/food-units-sheet.csv after each food's
 // own servings, a unit of the same name taking the sheet's grams, and the measure each page opens on;
+// D-128: the everyday and Indian names of docs/data/essential-food-names-sheet.csv added to IFCT's foods;
 // D-129: INDB's recipes listed in docs/data/indb-hidden-sheet.csv kept, but hidden from the phone's list;
 // docs/data/food-list-sources.md). Checks every file whole first and imports nothing if
 // any row is wrong. Running it again gives the same tables.
@@ -97,6 +98,12 @@ const namedOf = {
   home: withAliases(everydayOf.home.foods, HOME_FOOD_SOURCE, aliasRows),
   estimates: withAliases(everydayOf.estimates.foods, DISH_ESTIMATE_SOURCE, aliasRows),
 };
+// D-128: the everyday and Indian names of docs/data/essential-food-names-sheet.csv for IFCT's foods, after D-94's.
+const essentialNames = withAliases(
+  namedOf.ifct.foods,
+  IFCT_SOURCE,
+  readFoodAliases(readFileSync(path.join(root, 'docs/data/essential-food-names-sheet.csv'), 'utf8')),
+);
 const aliasesNamed = Object.values(namedOf).reduce((sum, one) => sum + one.named, packagedNamed.named);
 const aliasesAdded = Object.values(namedOf).reduce((sum, one) => sum + one.added, packagedNamed.added);
 const aliasesMissing = Object.values(namedOf).reduce((sum, one) => sum + one.missing, packagedNamed.missing);
@@ -108,7 +115,7 @@ const unitsFor = (source: FoodUnitSource, foods: readonly { code: string }[]) =>
   return { units, opensOn: (rows: Parameters<typeof opensOnOf>[0]) => opensOnOf(rows, units), missing: all.size - units.size };
 };
 const unitsOf = {
-  ifct: unitsFor('ifct2017', namedOf.ifct.foods),
+  ifct: unitsFor('ifct2017', essentialNames.foods),
   indb: unitsFor('indb', namedOf.indb.foods),
   home: unitsFor('home', namedOf.home.foods),
   estimates: unitsFor('dish_estimate', namedOf.estimates.foods),
@@ -118,11 +125,12 @@ const unitsMissing = Object.values(unitsOf).reduce((sum, one) => sum + one.missi
 const client = new pg.Client({ connectionString: url });
 await client.connect();
 try {
-  const result = await importFoods(client, namedOf.ifct.foods);
+  const result = await importFoods(client, essentialNames.foods);
   console.log(
     `Imported ${result.total} foods: ${result.hidden} hidden until checked, ${result.estimated} with estimated kcal. Everyday words (D-92): ${everydayMarked} marked, ${everydayMissing} whose food is not listed.`,
   );
   console.log(`Other names (D-94): ${aliasesAdded} added to ${aliasesNamed} foods and packaged foods; ${aliasesMissing} rows whose food is not listed.`);
+  console.log(`Essential foods' names (D-128): ${essentialNames.added} added to ${essentialNames.named} IFCT foods; ${essentialNames.missing} rows whose food is not listed.`);
   const ifctUnits = await importPortions(client, IFCT_SOURCE, [], unitsOf.ifct.units, unitsOf.ifct.opensOn);
   console.log(
     `Units from the owner's food database (D-102): IFCT ${ifctUnits.sheetUnits} units, ${ifctUnits.opening} foods opening on one; ${unitsMissing} rows of the units sheet whose food is not listed.`,

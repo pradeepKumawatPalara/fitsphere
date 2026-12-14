@@ -285,10 +285,14 @@ describe('D-59 home-style foods: foods:import and GET /v1/foods', () => {
   it('imports the approved rows of the committed sheet whole, each with its serving, flagged llm', async () => {
     const home = readHomeFoodsSheet(readFileSync(new URL('../../../../docs/data/home-foods-sheet.csv', import.meta.url), 'utf8'));
     try {
-      // D-59's 92 and D-94's 53 generic foods.
-      expect((await importFoods(client, home.foods, HOME_FOOD_SOURCE)).total).toBe(145);
-      expect(await importPortions(client, HOME_FOOD_SOURCE, home.portions)).toEqual({ servings: 145, units: 24, sheetUnits: 0, replaced: 0, opening: 0 });
-      expect(await homeFlags()).toEqual([{ flag: 'llm', n: 145 }]);
+      // D-59's 92, D-94's 53 generic foods (17 replaced in place and one held back by D-128) and D-128's 94
+      // essential foods: those read from IFCT or USDA or calculated carry no flag.
+      expect((await importFoods(client, home.foods, HOME_FOOD_SOURCE)).total).toBe(238);
+      expect(await importPortions(client, HOME_FOOD_SOURCE, home.portions)).toEqual({ servings: 238, units: 42, sheetUnits: 0, replaced: 0, opening: 0 });
+      expect(await homeFlags()).toEqual([
+        { flag: null, n: 97 },
+        { flag: 'llm', n: 141 },
+      ]);
     } finally {
       await importFoods(client, [], HOME_FOOD_SOURCE);
     }
@@ -343,12 +347,13 @@ describe('D-62 estimated dishes: foods:import and GET /v1/foods', () => {
 
   it('imports the approved rows of the committed sheet whole, each with its serving, flagged llm; the held rows stay out', async () => {
     try {
-      // D-62's 5,025, D-94's 1,823 and D-102's 195 rows of another base food ("Idli (Urad Dal)").
-      expect((await importFoods(client, ESTIMATES.foods, DISH_ESTIMATE_SOURCE)).total).toBe(7_043);
-      expect(await importPortions(client, DISH_ESTIMATE_SOURCE, ESTIMATES.portions)).toEqual({ servings: 7_043, units: 288, sheetUnits: 0, replaced: 0, opening: 0 });
+      // D-62's 5,025, D-94's 1,823 and D-102's 195 rows of another base food ("Idli (Urad Dal)"), less D-128's 8
+      // replaced by an essential food of the same name.
+      expect((await importFoods(client, ESTIMATES.foods, DISH_ESTIMATE_SOURCE)).total).toBe(7_035);
+      expect(await importPortions(client, DISH_ESTIMATE_SOURCE, ESTIMATES.portions)).toEqual({ servings: 7_035, units: 288, sheetUnits: 0, replaced: 0, opening: 0 });
       expect(
         (await client.query(`select flag, estimated, count(*)::int as n from app.foods where source = 'dish_estimate' group by flag, estimated`)).rows,
-      ).toEqual([{ flag: 'llm', estimated: true, n: 7_043 }]);
+      ).toEqual([{ flag: 'llm', estimated: true, n: 7_035 }]);
       // A held row stays out (D-94 still holds back one given the same values that did not fit it).
       expect((await client.query(`select count(*)::int as n from app.foods where code = 'est-heart-shaped-tea-sandwiches'`)).rows).toEqual([{ n: 0 }]);
     } finally {

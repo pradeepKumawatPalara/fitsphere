@@ -4081,6 +4081,60 @@ checksum), and the configuration template was left as it is.*
   merging, **only when the owner says so**; logged meals keep their own values. Risks R-010 and R-012 updated; Legal is
   told (Q-049, L-16).
 
+## D-128 Essential unbranded foods: everyday names for IFCT's foods, and the staples IFCT lacks
+- Status: **Accepted** (the owner, in chat, 2026-12-04 to 2026-12-08: "add these 362 food items into our food
+  database"; "I want to use IFCT chicken & paneer data"; and the four choices asked before building: names onto the
+  IFCT food (no second row), include the USDA foods, include the typed reference values flagged `llm`, replace the
+  estimates of the same food). Number taken as the next free one after D-127; the owner may renumber. Branch
+  `data/essential-foods`.
+- Problem: search finds IFCT's raw foods only by their table names ("Ladies finger", "Potato, brown skin, big",
+  "Bengal gram, dal"), and everyday staples IFCT lacks (curd, toned milk, kiwi, broccoli, oats, bread) were either
+  missing or the AI tool's estimates (D-94).
+- Answer: a list of 362 everyday unbranded Indian foods, each with its Hindi and regional names, a common unit and a
+  source for every value, made by Claude from the repository's own IFCT 2017 and USDA FNDDS files (published as the
+  owner's Sheet "Indian essential foods: nutrition values (unbranded)"). 358 are used: IFCT's chicken (the owner), so
+  USDA's four chicken rows are left out. IFCT's paneer is the one listed.
+  - **A food that is exactly one IFCT food** (247 foods, oils and ghee among them): its everyday name and other names
+    are added to that IFCT food's other names, in `docs/data/essential-food-names-sheet.csv` (232 IFCT foods named,
+    same format as D-94's other-names sheet, read by `foods:import` after it). No second row, so search never shows
+    two foods with the same values. 13 foods add nothing (IFCT already uses their name).
+  - **Every other food** joins `docs/data/home-foods-sheet.csv` (D-59's sheet, source `home`), approved, each with its
+    unit as its serving and its other names as search words; the notes give each value's source:
+    - IFCT 2017 averages of several varieties ("Banana" of four, "Mango, ripe" of seven), and IFCT's chicken leg and
+      freshwater crab with energy recalculated from their own protein, carbs and fat (IFCT's file flags their published
+      energy as wrong; IFCT's rows stay hidden, HIDDEN_UNTIL_CHECKED);
+    - USDA FNDDS (public domain, CC0), for foods IFCT lacks: curd, hung curd, butter, cheeses, bread, oats, cooked rice,
+      kiwi, broccoli and the rest (46). **An exception to D-47 (Indian food data only) for these foods alone, at the
+      owner's word**; USDA's archive stays as it is. USDA's carbohydrate (by difference) has its fibre taken out, as
+      IFCT's;
+    - calculated from a stated standard: the packet milks from FSSAI's fat and SNF standards, toned-milk curd, chaas,
+      25% fresh cream, sugar (8);
+    - typed reference values not read from a file in the repository (tofu, sabudana, makhana, soya chunks, sattu,
+      cornflour, rice flour, kabuli chana, foxtail and barnyard millet, dill, olive oil, salt; 14), from USDA SR
+      Legacy or NIN's "Nutritive Value of Indian Foods": **flagged `llm` and approved by the owner**, as D-53's rule
+      asks for values not read from a source.
+    Rows read from IFCT or USDA or calculated carry no flag.
+  - **The same food as an AI estimate** (the owner: replace): 17 generic estimates of D-94 (Greek yogurt, processed
+    cheese, fresh cream, skimmed milk and its powder, condensed milk, tofu, soya chunks, sprouted moong, rice flour,
+    sabudana, oats, cornflakes, sugar, tea, coffee, ketchup) take the new values in place, keeping their code and name
+    (D-94's other-names and D-102's units sheets name them), the everyday name added as a search word; D-94's raw
+    chicken breast estimate is held back (IFCT's is used); 8 estimated dishes of the same name (three milks, hung
+    curd, fresh cream, lemon juice, muskmelon, peanut butter) are held, their issue naming the row that replaces them.
+    The estimated coconut milk (a drink) stays; the new row is "Coconut milk, thick (for cooking)". Logged meals keep
+    their own values, and the servings they used stay in `app.food_portion_history`, so they still save.
+  - Checks: every row passes the sheets' own checks (energy within a quarter or 20 kcal of 4-4-9, limits, names);
+    names checked against every listed food (none repeats one); `foods:import` run whole on a local copy of the
+    database, then every unit and integration test.
+- What changes in the app: search finds IFCT's foods by everyday and Indian names ("bhindi", "besan", "keema"); 94
+  staples and averages are listed, as home-style foods are, right after an exact match. The sources sheet behind
+  Search foods' i still says home-style foods are a home recipe's typical values and does not credit USDA again: a
+  later phone change (not in this branch).
+- A rerun of `consolidated:convert` on the owner's file would write D-94's generic rows again over D-128's replaced
+  ones: rerun it only with the owner's word, and keep D-128's rows.
+- No migration, no phone change, no new build. `foods:import` on `fitsphere-dev` (which the Cloud Run beta shares) after
+  merging, **only when the owner says so**. IFCT used without NIN's permission (D-25, R-007) and USDA's terms as in
+  D-39; risk R-013 (home-style foods) now also covers values read from tables; Legal is told (Q-049).
+
 ## D-129 INDB recipes whose values cannot be right hidden from the food list
 - Status: **Accepted** (the owner, in chat, 2026-12-14: after the live database's check of INDB, "hide these ~160
   INDB dishes", answered "Yes"). Number taken as the next free one after D-128 (branch `data/essential-foods`; D-123
