@@ -25,6 +25,14 @@ new. A new table read by a list needs its trigger (the integration test checks).
 new build. **On `fitsphere-dev`: migration 0038 before the updated API, then the Cloud Run deploy; only
 when the owner says so.**
 
+**INDB recipes whose values cannot be right hidden — built on branch `data/indb-hidden` (D-129, 2026-12-14).** 165 of
+INDB's 1,014 recipes, listed with their problem in `docs/data/indb-hidden-sheet.csv`: 128 fried dishes that count the
+frying oil (Bhatura 793 kcal per 100 g) and 37, mostly soups, whose energy does not add up. `foods:import` loads them
+hidden (`readIndbHidden`, `withIndbHidden` in `apps/api/src/foods/indb.ts`): kept with their servings so logged meals
+stay valid, left out of `GET /v1/foods`. Values unchanged; the everyday ones are to be worked out again from recipes.
+No migration, no phone change, no new build. **On `fitsphere-dev`: `foods:import` after merging; only when the owner
+says so.**
+
 **Brand labels read from real labels in place of the AI tool's estimates — built on branch
 `data/brand-label-sources` (D-127, 2026-11-20 to 2026-11-24), in its own folder `D:\fitsphere-brand-sources`
 (removed once merged).** D-53's 408 `llm` rows of `docs/data/brand-labels-sheet.csv` were read again: 286 now

@@ -7,7 +7,7 @@ import { BRAND_LABEL_SOURCE, readBrandLabelsSheet } from '../../src/foods/brandL
 import { DISH_ESTIMATE_SOURCE, readDishEstimatesSheet } from '../../src/foods/dishEstimates.ts';
 import { HOME_FOOD_SOURCE, readHomeFoodsSheet } from '../../src/foods/homeFoods.ts';
 import { readIfctCsv } from '../../src/foods/ifct.ts';
-import { INDB_GROUP, INDB_SOURCE, readIndbCsv } from '../../src/foods/indb.ts';
+import { INDB_GROUP, INDB_SOURCE, readIndbCsv, readIndbHidden, withIndbHidden } from '../../src/foods/indb.ts';
 import { importDishes, importFoods, importMeasures, importPackagedFoods, importPortions, importUsdaArchive } from '../../src/foods/importFoods.ts';
 import { readMeasuresSheet } from '../../src/foods/measures.ts';
 import { readPackagedCsv, withExtraPackaged } from '../../src/foods/offIndia.ts';
@@ -596,6 +596,27 @@ describe('D-46 INDB recipes: foods:import and GET /v1/foods', () => {
       expect(await importPortions(client, INDB_SOURCE, indb.portions)).toEqual({ servings: 917, units: 0, sheetUnits: 0, replaced: 0, opening: 0 });
       const { rows } = await client.query(`select count(*)::int as n, bool_and(estimated) as estimated from app.foods where source = 'indb'`);
       expect(rows).toEqual([{ n: 1_014, estimated: true }]);
+    } finally {
+      await importFoods(client, [], INDB_SOURCE);
+    }
+  });
+
+  it('D-129 keeps the recipes whose values cannot be right, with their servings, but leaves them out of the list', async () => {
+    const read = (name: string) => readFileSync(new URL(`../../../../data/foods/${name}`, import.meta.url), 'utf8');
+    const indb = readIndbCsv(read('indb-foods.csv'), read('indb-portions.csv'));
+    const hidden = readIndbHidden(readFileSync(new URL('../../../../docs/data/indb-hidden-sheet.csv', import.meta.url), 'utf8'), indb.foods);
+    const user = await api.signUpWithAccount();
+    try {
+      expect(await importFoods(client, withIndbHidden(indb.foods, hidden), INDB_SOURCE)).toEqual({ total: 1_014, hidden: 165, estimated: 1_014 });
+      await importPortions(client, INDB_SOURCE, indb.portions);
+      // Bhatura stays in the table with its serving, so a meal logged with it stays valid.
+      const kept = await client.query(`select f.hidden, count(p.*)::int as servings from app.foods f left join app.food_portions p using (source, code)
+        where f.source = 'indb' and f.code = 'ASC143' group by f.hidden`);
+      expect(kept.rows).toEqual([{ hidden: true, servings: 1 }]);
+      const served = ((await getFoods(user.token)).json() as FoodsResponse).items?.filter((food) => food.source === 'indb') ?? [];
+      expect(served).toHaveLength(1_014 - 165);
+      expect(served.some((food) => food.code === 'ASC143')).toBe(false);
+      expect(served.some((food) => food.code === 'ASC113')).toBe(true);
     } finally {
       await importFoods(client, [], INDB_SOURCE);
     }

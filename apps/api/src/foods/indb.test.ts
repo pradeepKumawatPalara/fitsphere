@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseCsv, toCsv } from './csv.ts';
 import { FoodListError } from './ifct.ts';
-import { convertIndb, INDB_GROUP, readIndbCsv } from './indb.ts';
+import { convertIndb, INDB_GROUP, readIndbCsv, readIndbHidden, withIndbHidden } from './indb.ts';
 
 // The Indian Nutrient Databank's recipes for the food list (D-46). Synthetic rows in INDB.xlsx's
 // columns; the real file is converted by `npm run indb:convert`.
@@ -82,5 +82,48 @@ describe('D-46 the committed INDB files', () => {
     expect(portions).toHaveLength(917);
     expect(new Set(portions.map((portion) => portion.code)).size).toBe(917);
     expect(parseCsv(read('indb-foods.csv'))[0]).toEqual(['food_code', 'name', 'category', 'kcal', 'protein_g', 'carbs_g', 'fat_g', 'fibre_g']);
+  });
+});
+
+describe('D-129 INDB recipes hidden because their values cannot be right', () => {
+  const read = (name: string) => readFileSync(new URL(`../../../../data/foods/${name}`, import.meta.url), 'utf8');
+  const sheet = () => readFileSync(new URL('../../../../docs/data/indb-hidden-sheet.csv', import.meta.url), 'utf8');
+  const indb = () => readIndbCsv(read('indb-foods.csv'), read('indb-portions.csv'));
+
+  it('hides 165 of the 1,014 recipes: 128 counting the frying oil, 37 whose values do not add up', () => {
+    const hidden = readIndbHidden(sheet(), indb().foods);
+
+    expect(hidden.size).toBe(165);
+    expect([...hidden.values()].filter((problem) => problem.startsWith('frying oil'))).toHaveLength(128);
+    expect([...hidden.values()].filter((problem) => problem.startsWith('values do not add up'))).toHaveLength(37);
+    for (const code of ['ASC143', 'ASC107', 'ASC214', 'ASC277', 'ASC279', 'ASC351', 'ASC081', 'BFP142']) expect(hidden.has(code)).toBe(true);
+  });
+
+  it('keeps the recipes whose fat or energy is right: dressings, tadka, oil pickles, spice blends, plain dishes', () => {
+    const hidden = readIndbHidden(sheet(), indb().foods);
+
+    // Mayonnaise, French dressing, jeera tadka, garlic pickle, garam masala, boiled rice, plain dosa.
+    for (const code of ['ASC266', 'BFP310', 'BFP167', 'OSR052', 'BFP001', 'ASC113', 'BFP148']) expect(hidden.has(code)).toBe(false);
+  });
+
+  it('marks them hidden with their problem, the others unchanged, every recipe and serving kept', () => {
+    const { foods, portions } = indb();
+    const marked = withIndbHidden(foods, readIndbHidden(sheet(), foods));
+
+    expect(marked).toHaveLength(1_014);
+    expect(portions).toHaveLength(917);
+    expect(marked.filter((food) => food.hidden)).toHaveLength(165);
+    expect(marked.find((food) => food.code === 'ASC143')).toMatchObject({ name: 'Bhatura', hidden: true, note: expect.stringMatching(/^Hidden \(D-129\): frying oil/) });
+    expect(marked.find((food) => food.code === 'ASC113')).toEqual(foods.find((food) => food.code === 'ASC113'));
+  });
+
+  it('refuses a code that is not INDB’s, a name that is not its own, a missing problem or a code twice', () => {
+    const foods = indb().foods;
+    const head = 'code,name,problem\n';
+    expect(() => readIndbHidden('code,name\n', foods)).toThrow('INDB hidden: the header is not as expected');
+    expect(() => readIndbHidden(`${head}ASC999,Nothing,x\n`, foods)).toThrow('INDB hidden, line 2: no INDB recipe ASC999');
+    expect(() => readIndbHidden(`${head}ASC143,Puri,x\n`, foods)).toThrow("INDB hidden, line 2: the name is not INDB's for ASC143");
+    expect(() => readIndbHidden(`${head}ASC143,Bhatura, \n`, foods)).toThrow('INDB hidden, line 2: no problem given');
+    expect(() => readIndbHidden(`${head}ASC143,Bhatura,x\nASC143,Bhatura,y\n`, foods)).toThrow('INDB hidden, line 3: ASC143 appears twice');
   });
 });
