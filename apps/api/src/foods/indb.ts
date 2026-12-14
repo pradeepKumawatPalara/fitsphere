@@ -6,6 +6,7 @@
 // the repository (`npm run indb:convert`), and `readIndbCsv` reads them back for `foods:import`. Every
 // value is estimated.
 import { SERVING_GRAMS_MAX, SERVING_LABEL_MAX } from '@fitsphere/shared';
+import { parseCsv } from './csv.ts';
 import type { ImportedFood } from './ifct.ts';
 import { FoodListError } from './ifct.ts';
 import { portionLabel, readServingListCsv, USDA_FOODS_HEADER, USDA_PORTIONS_HEADER, type ImportedPortion, type ServingList } from './usda.ts';
@@ -92,4 +93,37 @@ function decimal(value: number): string {
 /** Parses and checks both files whole, as USDA's; every INDB value is estimated. */
 export function readIndbCsv(foodsText: string, portionsText: string): { foods: ImportedFood[]; portions: ImportedPortion[] } {
   return readServingListCsv(INDB_LIST, foodsText, portionsText);
+}
+
+const HIDDEN_HEADER = ['code', 'name', 'problem'] as const;
+
+/**
+ * D-129: INDB's recipes whose values cannot be right, from docs/data/indb-hidden-sheet.csv (code, name,
+ * problem): fried dishes that count the frying oil left in the pan (bhatura 793 kcal and 83 g fat per
+ * 100 g) and dishes whose values do not add up (a clear chicken soup of 48 kcal with 12 g fat). They stay
+ * in the table with their servings, so meals logged with them stay valid, but are left out of the list
+ * the phone reads, as IFCT's rows hidden until checked. Checked whole: every code is one of INDB's with the
+ * same name, once, with its problem; any mistake refuses all of it.
+ */
+export function readIndbHidden(text: string, foods: readonly ImportedFood[]): Map<string, string> {
+  const [header, ...rows] = parseCsv(text);
+  if (header?.join(',') !== HIDDEN_HEADER.join(',')) throw new FoodListError('INDB hidden: the header is not as expected');
+  const nameOf = new Map(foods.map((food) => [food.code, food.name]));
+  const hidden = new Map<string, string>();
+  rows.forEach((row, index) => {
+    const line = `INDB hidden, line ${index + 2}`;
+    const [code = '', name = '', problem = ''] = row;
+    if (row.length !== HIDDEN_HEADER.length) throw new FoodListError(`${line}: ${row.length} fields`);
+    if (!nameOf.has(code)) throw new FoodListError(`${line}: no INDB recipe ${code}`);
+    if (nameOf.get(code) !== name) throw new FoodListError(`${line}: the name is not INDB's for ${code}`);
+    if (!problem.trim()) throw new FoodListError(`${line}: no problem given`);
+    if (hidden.has(code)) throw new FoodListError(`${line}: ${code} appears twice`);
+    hidden.set(code, problem.trim());
+  });
+  return hidden;
+}
+
+/** The recipes with those of `hidden` left out of the phone's list, each noting its problem. */
+export function withIndbHidden(foods: readonly ImportedFood[], hidden: ReadonlyMap<string, string>): ImportedFood[] {
+  return foods.map((food) => (hidden.has(food.code) ? { ...food, hidden: true, note: `Hidden (D-129): ${hidden.get(food.code)}` } : food));
 }

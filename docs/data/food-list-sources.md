@@ -456,6 +456,29 @@ The IFCT 2017 book says its egg values are not all for raw food:
 - **In the app:** tagged "INDB", listed after FitSphere's dishes and before IFCT's foods; a recipe
   opens on its serving, as INDB's per-100 g values are of the raw ingredients, not the cooked dish.
   Not used for FitSphere's own dishes, which stay the owner's measured recipes (D-26).
+- **Hidden because their values cannot be right (D-129, 2026-12-14):** 165 of the 1,014 recipes,
+  listed with their problem in `docs/data/indb-hidden-sheet.csv` (code, name, problem) and loaded
+  hidden by `foods:import`: kept in `app.foods` with their servings, so meals logged with them stay
+  valid, but left out of the list the phone reads, as IFCT's rows hidden until checked. Found by
+  checking every recipe's values against each other; the owner's live database gave the same
+  counts. Values are not changed.
+  - **128 count the frying oil left in the pan:** fat far too high and protein and carbs far too
+    low, so every value is wrong, not only fat (Bhatura 793 kcal, 82.6 g fat and 10.7 g carbs per
+    100 g, where a bhatura is about 360 kcal; Dum aloo 682 kcal; Boondi raita 688 kcal). Every
+    recipe over 35 g fat per 100 g, and 9 under it with the same pattern (fat about nine tenths of
+    the energy, protein and carbs a few grams: kofta curries, Gobi 65, Cabbage manchurian, Bharwa
+    karela, Mango malpua).
+  - **37 whose values do not add up:** energy more than 20% (and 20 kcal) from 4 × protein + 4 ×
+    carbs + 9 × fat + 2 × fibre, nearly all soups (Clear chicken soup 48 kcal with 12 g fat), with
+    two pulaos, a few meat dishes and Brown sauce; and a soup of 484 kcal and 56.6 g fat (Chinese
+    cabbage and meat ball soup).
+  - **Kept, though fatty or off, because the values fit the food:** Mayonnaise, French dressing,
+    Tartare sauce, Thousand island dressing, the cumin and mustard seed baghars (oil and seeds), the
+    coconut, garlic and potato pickles in oil, Peanut burfi and Sunflower cookies; and four spice
+    blends (Garam masala, Rasam powder, Pav bhaji masala, Panch phoran) whose energy leaves fibre out,
+    as IFCT's spices do.
+  - The everyday ones (bhatura, poori, dum aloo, pakoras, dahi bhalla, boondi raita, kadhi pakora)
+    are to be worked out again from recipes and listed apart; not in this change.
 
 ## Brand labels: FitSphere's brand-labels sheet (D-49)
 `docs/data/brand-labels-sheet.csv` holds packaged Indian foods with the values their brands publish,

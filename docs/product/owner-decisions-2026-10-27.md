@@ -4135,6 +4135,25 @@ checksum), and the configuration template was left as it is.*
   merging, **only when the owner says so**. IFCT used without NIN's permission (D-25, R-007) and USDA's terms as in
   D-39; risk R-013 (home-style foods) now also covers values read from tables; Legal is told (Q-049).
 
+## D-129 INDB recipes whose values cannot be right hidden from the food list
+- Status: **Accepted** (the owner, in chat, 2026-12-14: after the live database's check of INDB, "hide these ~160
+  INDB dishes", answered "Yes"). Number taken as the next free one after D-128 (branch `data/essential-foods`; D-123
+  is reserved for the Home workout toggle); the owner may renumber. Branch `data/indb-hidden`.
+- Problem: about one INDB recipe in six shows values no dish can have. 128 fried dishes count the frying oil left in
+  the pan (Bhatura 793 kcal and 82.6 g fat per 100 g; a bhatura logged showed about 600 kcal where it is about 270),
+  and 37, nearly all soups, have energy far from their protein, carbs and fat (Clear chicken soup 48 kcal with 12 g
+  fat). The owner's live database gave the same counts (INDB: 127 over 35 g fat, 36 whose energy does not add up).
+- Answer: the 165 recipes are listed with their problem in `docs/data/indb-hidden-sheet.csv`; `foods:import` loads
+  them hidden (`readIndbHidden`, `withIndbHidden` in `apps/api/src/foods/indb.ts`), as IFCT's rows hidden until
+  checked: kept in `app.foods` with their servings, so meals logged with them stay valid and can be saved again, but
+  left out of `GET /v1/foods`. Values are not changed. Kept though fatty or off, as the values fit the food: dressings
+  and mayonnaise, the seed baghars, three oil pickles, Peanut burfi, Sunflower cookies and four spice blends
+  (`food-list-sources.md`, INDB section).
+- Next, not in this change: the everyday dishes among them (bhatura, poori, dum aloo, pakoras, dahi bhalla, boondi
+  raita, kadhi pakora) worked out again from recipes and listed apart.
+- No migration, no phone change, no new build. Phones download the food list once, without these 165 (the list's
+  version changes). `foods:import` on `fitsphere-dev` after merging, **only when the owner says so**.
+
 ---
 
 ## Proposed replacement wording for the two invariants

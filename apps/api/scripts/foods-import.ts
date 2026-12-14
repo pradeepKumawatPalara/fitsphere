@@ -16,6 +16,7 @@
 // the foods' and packaged foods' own; D-102: the units of docs/data/food-units-sheet.csv after each food's
 // own servings, a unit of the same name taking the sheet's grams, and the measure each page opens on;
 // D-128: the everyday and Indian names of docs/data/essential-food-names-sheet.csv added to IFCT's foods;
+// D-129: INDB's recipes listed in docs/data/indb-hidden-sheet.csv kept, but hidden from the phone's list;
 // docs/data/food-list-sources.md). Checks every file whole first and imports nothing if
 // any row is wrong. Running it again gives the same tables.
 import { readFileSync } from 'node:fs';
@@ -30,7 +31,7 @@ import { readEverydayFoods, withEverydayWords } from '../src/foods/everydayFoods
 import { readFoodAliases, withAliases, withPackagedAliases } from '../src/foods/foodAliases.ts';
 import { opensOnOf, readFoodUnitsSheet, unitsOfSource, withPackagedUnits, type FoodUnitSource } from '../src/foods/foodUnits.ts';
 import { IFCT_SOURCE, readIfctCsv } from '../src/foods/ifct.ts';
-import { INDB_SOURCE, readIndbCsv } from '../src/foods/indb.ts';
+import { INDB_SOURCE, readIndbCsv, readIndbHidden, withIndbHidden } from '../src/foods/indb.ts';
 import { importDishes, importFoods, importMeasures, importPackagedFoods, importPortions, importUsdaArchive } from '../src/foods/importFoods.ts';
 import { readMeasuresSheet } from '../src/foods/measures.ts';
 import { withSingleUnits } from '../src/foods/servingUnits.ts';
@@ -72,10 +73,13 @@ const unitSheet = readFoodUnitsSheet(readFileSync(path.join(root, 'docs/data/foo
 const packagedUnits = unitsOfSource(unitSheet, 'packaged');
 const packaged = packagedNamed.foods.map((food) => withPackagedUnits(food, packagedUnits.get(food.barcode)));
 const packagedUnitsMissing = [...packagedUnits.keys()].filter((barcode) => !packaged.some((food) => food.barcode === barcode)).length;
-const indb = readIndbCsv(
+const indbRead = readIndbCsv(
   readFileSync(path.join(root, 'data/foods/indb-foods.csv'), 'utf8'),
   readFileSync(path.join(root, 'data/foods/indb-portions.csv'), 'utf8'),
 );
+// D-129: INDB's recipes whose values cannot be right, hidden from the phone's list (kept for logged meals).
+const indbHidden = readIndbHidden(readFileSync(path.join(root, 'docs/data/indb-hidden-sheet.csv'), 'utf8'), indbRead.foods);
+const indb = { foods: withIndbHidden(indbRead.foods, indbHidden), portions: indbRead.portions };
 // Every serving too, before anything is written: none may be named "oz" (D-76).
 for (const portions of [indb.portions, labels.portions, home.portions, estimates.portions]) withSingleUnits(portions);
 // D-92: the approved everyday words of docs/data/everyday-foods-sheet.csv, marked among the foods' other names.
@@ -140,7 +144,7 @@ try {
   const indbFoods = await importFoods(client, namedOf.indb.foods, INDB_SOURCE);
   const indbServings = await importPortions(client, INDB_SOURCE, indb.portions, unitsOf.indb.units, unitsOf.indb.opensOn);
   console.log(
-    `Imported ${indbFoods.total} INDB recipes with ${indbServings.servings} servings (${indbServings.units} single units), all estimated; units of the owner's database: ${indbServings.sheetUnits} added, ${indbServings.replaced} servings given its grams, ${indbServings.opening} foods opening on one.`,
+    `Imported ${indbFoods.total} INDB recipes (${indbFoods.hidden} hidden, D-129) with ${indbServings.servings} servings (${indbServings.units} single units), all estimated; units of the owner's database: ${indbServings.sheetUnits} added, ${indbServings.replaced} servings given its grams, ${indbServings.opening} foods opening on one.`,
   );
   const archived = await importUsdaArchive(client, usda.foods, usda.portions);
   console.log(`Kept ${archived} USDA foods in their archive, not in the food list.`);
